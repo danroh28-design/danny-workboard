@@ -199,7 +199,7 @@ def main():
         return
     clips = build(scenes, set(args.force))
     items = playlist(scenes, config, clips)
-    final = build_video.concat([p for p, _ in items], out(f"{name}.mp4"))
+    final = build_video.concat([p for p, _ in items], out(f"{name}.mp4"), config.get("bgm"))
     lines = chapters(items)
     print(f"done: {final}")
     if args.release:

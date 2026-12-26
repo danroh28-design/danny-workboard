@@ -1,0 +1,8 @@
+{
+ "name": "video11",
+ "loudness": "linear",
+ "bgm": {
+  "style": "ambient",
+  "gainDb": -9
+ }
+}

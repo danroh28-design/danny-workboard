@@ -1,0 +1,3681 @@
+[
+ {
+  "id": 1,
+  "layout": "shadowTitle",
+  "pageno": false,
+  "narration": "それでは、スピーキングですぐ使える表現を聞いて、繰り返してみましょう。",
+  "chapter": "はじめに・1周目（和訳つき）",
+  "kicker": "TOEFL iBT Speaking",
+  "title": "表現シャドーイング",
+  "sub": "スピーキングですぐ使える表現32",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "jp": "それでは、スピーキングですぐ使える表現を聞いて、繰り返してみましょう。",
+    "state": 0
+   },
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "catNo": 1,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 1,
+  "total": 32,
+  "text": "**I would argue that** studying abroad helps students become more independent.",
+  "ja": "留学は学生がより自立する助けになると私は思います。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I would argue that studying abroad helps students become more independent.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 2,
+  "total": 32,
+  "text": "**In my opinion,** remote work has made employees more productive overall.",
+  "ja": "私の意見では、リモートワークは全体的に従業員の生産性を高めました。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In my opinion, remote work has made employees more productive overall.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 3,
+  "total": 32,
+  "text": "**I’m fairly convinced that** social media does more harm than good for teenagers.",
+  "ja": "SNSは十代の若者にとって良い面より悪い面の方が大きいと、私はかなり確信しています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I’m fairly convinced that social media does more harm than good for teenagers.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 4,
+  "total": 32,
+  "text": "**Personally, I think** smaller class sizes lead to better learning outcomes.",
+  "ja": "個人的には、クラスの人数が少ない方が学習効果は高いと思います。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Personally, I think smaller class sizes lead to better learning outcomes.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "catNo": 2,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 5,
+  "total": 32,
+  "text": "**This is largely because** people today have far less free time than before.",
+  "ja": "これは主に、今の人々が以前よりずっと自由な時間が少ないからです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This is largely because people today have far less free time than before.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 6,
+  "total": 32,
+  "text": "**The main reason is that** public transportation saves both time and money.",
+  "ja": "主な理由は、公共交通機関が時間とお金の両方を節約できるからです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The main reason is that public transportation saves both time and money.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 7,
+  "total": 32,
+  "text": "**That’s mainly due to the fact that** technology changes faster than regulations can keep up.",
+  "ja": "それは主に、技術の変化が規制の整備よりも速く進むためです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "That’s mainly due to the fact that technology changes faster than regulations can keep up.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 8,
+  "total": 32,
+  "text": "**One key reason is that** early exposure to a skill builds lasting confidence.",
+  "ja": "重要な理由の一つは、早いうちからスキルに触れることが長く続く自信につながるからです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One key reason is that early exposure to a skill builds lasting confidence.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "catNo": 3,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 9,
+  "total": 32,
+  "text": "**For instance,** many universities now offer flexible online courses for working students.",
+  "ja": "例えば、多くの大学が働きながら学ぶ学生向けに柔軟なオンライン講座を提供しています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "For instance, many universities now offer flexible online courses for working students.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 10,
+  "total": 32,
+  "text": "**A good example of this would be** how libraries have become community study hubs.",
+  "ja": "その良い例が、図書館が地域の学習拠点になっていることです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A good example of this would be how libraries have become community study hubs.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 11,
+  "total": 32,
+  "text": "**To illustrate this point,** consider how smartphones have changed the way we take notes.",
+  "ja": "この点を説明すると、スマートフォンがメモの取り方をどう変えたかを考えてみてください。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "To illustrate this point, consider how smartphones have changed the way we take notes.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 12,
+  "total": 32,
+  "text": "**Take, for example,** the way carpooling has reduced traffic in many cities.",
+  "ja": "例えば、カープールが多くの都市で渋滞を減らしている例を挙げられます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Take, for example, the way carpooling has reduced traffic in many cities.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "比較・対照",
+  "catNo": 4,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 13,
+  "total": 32,
+  "text": "**On the other hand,** some students clearly prefer studying in a quiet environment.",
+  "ja": "一方で、静かな環境で勉強する方を明らかに好む学生もいます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "On the other hand, some students clearly prefer studying in a quiet environment.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 14,
+  "total": 32,
+  "text": "**In contrast,** older generations often relied more on face-to-face communication.",
+  "ja": "対照的に、上の世代は対面でのコミュニケーションに頼ることが多かったです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In contrast, older generations often relied more on face-to-face communication.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 15,
+  "total": 32,
+  "text": "**Compared to** traditional classrooms, online learning offers much greater flexibility.",
+  "ja": "従来の教室と比べると、オンライン学習ははるかに高い柔軟性を持っています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Compared to traditional classrooms, online learning offers much greater flexibility.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 16,
+  "total": 32,
+  "text": "**Unlike** group projects, individual assignments allow students to work at their own pace.",
+  "ja": "グループ課題と違い、個人課題では学生が自分のペースで進めることができます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Unlike group projects, individual assignments allow students to work at their own pace.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "情報を加える",
+  "catNo": 5,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 17,
+  "total": 32,
+  "text": "**In addition,** regular exercise has been shown to improve concentration significantly.",
+  "ja": "さらに、定期的な運動は集中力を大きく高めることが示されています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In addition, regular exercise has been shown to improve concentration significantly.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 18,
+  "total": 32,
+  "text": "**On top of that,** a good mentor can make the learning process far less stressful.",
+  "ja": "それに加えて、良いメンターがいれば学習の過程のストレスをずっと減らせます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "On top of that, a good mentor can make the learning process far less stressful.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 19,
+  "total": 32,
+  "text": "**Furthermore,** many companies now offer mental health support as part of their benefits.",
+  "ja": "さらに、多くの企業が福利厚生の一環としてメンタルヘルスのサポートを提供しています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Furthermore, many companies now offer mental health support as part of their benefits.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 20,
+  "total": 32,
+  "text": "**Not only that, but** studying with friends can also make learning more enjoyable.",
+  "ja": "それだけでなく、友達と一緒に勉強することで学習をより楽しくすることもできます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Not only that, but studying with friends can also make learning more enjoyable.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "譲歩する",
+  "catNo": 6,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 21,
+  "total": 32,
+  "text": "**Although this may be true,** there are still some clear drawbacks to consider.",
+  "ja": "それは確かにそうかもしれませんが、考慮すべき明らかな欠点もまだあります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Although this may be true, there are still some clear drawbacks to consider.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 22,
+  "total": 32,
+  "text": "**Even though some people disagree,** I still believe the benefits outweigh the costs.",
+  "ja": "反対する人もいますが、それでも私はメリットがデメリットを上回ると思います。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Even though some people disagree, I still believe the benefits outweigh the costs.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 23,
+  "total": 32,
+  "text": "**While it’s true that** change can be difficult, it often leads to real growth.",
+  "ja": "変化が難しいのは事実ですが、それはしばしば本当の成長につながります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "While it’s true that change can be difficult, it often leads to real growth.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 24,
+  "total": 32,
+  "text": "**Granted,** the new policy has its critics, but overall it seems to be working.",
+  "ja": "確かに新しい政策には批判もありますが、全体としてはうまく機能しているようです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Granted, the new policy has its critics, but overall it seems to be working.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "catNo": 7,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 25,
+  "total": 32,
+  "text": "**According to recent studies,** sleep plays a major role in memory formation.",
+  "ja": "最近の研究によると、睡眠は記憶の形成に大きな役割を果たしています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "According to recent studies, sleep plays a major role in memory formation.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 26,
+  "total": 32,
+  "text": "**As the data suggests,** younger workers tend to value flexibility over salary.",
+  "ja": "データが示すように、若い労働者は給料より柔軟性を重視する傾向があります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "As the data suggests, younger workers tend to value flexibility over salary.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 27,
+  "total": 32,
+  "text": "**This supports the idea that** early feedback helps students improve faster.",
+  "ja": "これは、早い段階でのフィードバックが学生の上達を早めるという考えを裏付けています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This supports the idea that early feedback helps students improve faster.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 28,
+  "total": 32,
+  "text": "**This seems to contradict the claim that** technology always makes us less social.",
+  "ja": "これは、「テクノロジーは常に人を非社交的にする」という主張と矛盾しているようです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This seems to contradict the claim that technology always makes us less social.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "catNo": 8,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 29,
+  "total": 32,
+  "text": "**Overall, I believe** the advantages clearly outweigh the disadvantages in this case.",
+  "ja": "全体として、この場合は利点が欠点を明らかに上回ると思います。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Overall, I believe the advantages clearly outweigh the disadvantages in this case.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 30,
+  "total": 32,
+  "text": "**To sum up,** both approaches have merit, but one tends to work better long-term.",
+  "ja": "まとめると、どちらの方法にも利点がありますが、長期的には一方がより効果的な傾向があります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "To sum up, both approaches have merit, but one tends to work better long-term.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 31,
+  "total": 32,
+  "text": "**All things considered,** I would choose the option that offers more flexibility.",
+  "ja": "すべてを考慮すると、私はより柔軟性のある選択肢を選びます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "All things considered, I would choose the option that offers more flexibility.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 32,
+  "total": 32,
+  "text": "**In the end,** it really comes down to what each individual values most.",
+  "ja": "結局のところ、それぞれの人が何を最も重視するかにかかっています。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In the end, it really comes down to what each individual values most.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "catNo": 1,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ],
+  "chapter": "2周目"
+ },
+ {
+  "id": 43,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 1,
+  "total": 32,
+  "text": "**I would argue that** studying abroad helps students become more independent.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I would argue that studying abroad helps students become more independent.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 2,
+  "total": 32,
+  "text": "**In my opinion,** remote work has made employees more productive overall.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In my opinion, remote work has made employees more productive overall.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 3,
+  "total": 32,
+  "text": "**I’m fairly convinced that** social media does more harm than good for teenagers.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I’m fairly convinced that social media does more harm than good for teenagers.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 4,
+  "total": 32,
+  "text": "**Personally, I think** smaller class sizes lead to better learning outcomes.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Personally, I think smaller class sizes lead to better learning outcomes.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "catNo": 2,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 5,
+  "total": 32,
+  "text": "**This is largely because** people today have far less free time than before.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This is largely because people today have far less free time than before.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 6,
+  "total": 32,
+  "text": "**The main reason is that** public transportation saves both time and money.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The main reason is that public transportation saves both time and money.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 7,
+  "total": 32,
+  "text": "**That’s mainly due to the fact that** technology changes faster than regulations can keep up.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "That’s mainly due to the fact that technology changes faster than regulations can keep up.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 8,
+  "total": 32,
+  "text": "**One key reason is that** early exposure to a skill builds lasting confidence.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One key reason is that early exposure to a skill builds lasting confidence.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "catNo": 3,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 9,
+  "total": 32,
+  "text": "**For instance,** many universities now offer flexible online courses for working students.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "For instance, many universities now offer flexible online courses for working students.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 10,
+  "total": 32,
+  "text": "**A good example of this would be** how libraries have become community study hubs.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A good example of this would be how libraries have become community study hubs.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 11,
+  "total": 32,
+  "text": "**To illustrate this point,** consider how smartphones have changed the way we take notes.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "To illustrate this point, consider how smartphones have changed the way we take notes.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 12,
+  "total": 32,
+  "text": "**Take, for example,** the way carpooling has reduced traffic in many cities.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Take, for example, the way carpooling has reduced traffic in many cities.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "比較・対照",
+  "catNo": 4,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 13,
+  "total": 32,
+  "text": "**On the other hand,** some students clearly prefer studying in a quiet environment.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "On the other hand, some students clearly prefer studying in a quiet environment.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 14,
+  "total": 32,
+  "text": "**In contrast,** older generations often relied more on face-to-face communication.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In contrast, older generations often relied more on face-to-face communication.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 15,
+  "total": 32,
+  "text": "**Compared to** traditional classrooms, online learning offers much greater flexibility.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Compared to traditional classrooms, online learning offers much greater flexibility.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 16,
+  "total": 32,
+  "text": "**Unlike** group projects, individual assignments allow students to work at their own pace.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Unlike group projects, individual assignments allow students to work at their own pace.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "情報を加える",
+  "catNo": 5,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 17,
+  "total": 32,
+  "text": "**In addition,** regular exercise has been shown to improve concentration significantly.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In addition, regular exercise has been shown to improve concentration significantly.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 18,
+  "total": 32,
+  "text": "**On top of that,** a good mentor can make the learning process far less stressful.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "On top of that, a good mentor can make the learning process far less stressful.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 19,
+  "total": 32,
+  "text": "**Furthermore,** many companies now offer mental health support as part of their benefits.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Furthermore, many companies now offer mental health support as part of their benefits.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 20,
+  "total": 32,
+  "text": "**Not only that, but** studying with friends can also make learning more enjoyable.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Not only that, but studying with friends can also make learning more enjoyable.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "譲歩する",
+  "catNo": 6,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 21,
+  "total": 32,
+  "text": "**Although this may be true,** there are still some clear drawbacks to consider.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Although this may be true, there are still some clear drawbacks to consider.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 22,
+  "total": 32,
+  "text": "**Even though some people disagree,** I still believe the benefits outweigh the costs.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Even though some people disagree, I still believe the benefits outweigh the costs.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 23,
+  "total": 32,
+  "text": "**While it’s true that** change can be difficult, it often leads to real growth.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "While it’s true that change can be difficult, it often leads to real growth.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 24,
+  "total": 32,
+  "text": "**Granted,** the new policy has its critics, but overall it seems to be working.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Granted, the new policy has its critics, but overall it seems to be working.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "catNo": 7,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 25,
+  "total": 32,
+  "text": "**According to recent studies,** sleep plays a major role in memory formation.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "According to recent studies, sleep plays a major role in memory formation.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 26,
+  "total": 32,
+  "text": "**As the data suggests,** younger workers tend to value flexibility over salary.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "As the data suggests, younger workers tend to value flexibility over salary.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 27,
+  "total": 32,
+  "text": "**This supports the idea that** early feedback helps students improve faster.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This supports the idea that early feedback helps students improve faster.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 28,
+  "total": 32,
+  "text": "**This seems to contradict the claim that** technology always makes us less social.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This seems to contradict the claim that technology always makes us less social.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "catNo": 8,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 29,
+  "total": 32,
+  "text": "**Overall, I believe** the advantages clearly outweigh the disadvantages in this case.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Overall, I believe the advantages clearly outweigh the disadvantages in this case.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 30,
+  "total": 32,
+  "text": "**To sum up,** both approaches have merit, but one tends to work better long-term.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "To sum up, both approaches have merit, but one tends to work better long-term.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 31,
+  "total": 32,
+  "text": "**All things considered,** I would choose the option that offers more flexibility.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "All things considered, I would choose the option that offers more flexibility.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 32,
+  "total": 32,
+  "text": "**In the end,** it really comes down to what each individual values most.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In the end, it really comes down to what each individual values most.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "catNo": 1,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ],
+  "chapter": "3周目"
+ },
+ {
+  "id": 83,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 1,
+  "total": 32,
+  "text": "**I would argue that** studying abroad helps students become more independent.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I would argue that studying abroad helps students become more independent.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 2,
+  "total": 32,
+  "text": "**In my opinion,** remote work has made employees more productive overall.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In my opinion, remote work has made employees more productive overall.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 3,
+  "total": 32,
+  "text": "**I’m fairly convinced that** social media does more harm than good for teenagers.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I’m fairly convinced that social media does more harm than good for teenagers.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "意見を述べる",
+  "n": 4,
+  "total": 32,
+  "text": "**Personally, I think** smaller class sizes lead to better learning outcomes.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Personally, I think smaller class sizes lead to better learning outcomes.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "catNo": 2,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 5,
+  "total": 32,
+  "text": "**This is largely because** people today have far less free time than before.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This is largely because people today have far less free time than before.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 6,
+  "total": 32,
+  "text": "**The main reason is that** public transportation saves both time and money.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The main reason is that public transportation saves both time and money.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 7,
+  "total": 32,
+  "text": "**That’s mainly due to the fact that** technology changes faster than regulations can keep up.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "That’s mainly due to the fact that technology changes faster than regulations can keep up.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "理由を述べる",
+  "n": 8,
+  "total": 32,
+  "text": "**One key reason is that** early exposure to a skill builds lasting confidence.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One key reason is that early exposure to a skill builds lasting confidence.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "catNo": 3,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 9,
+  "total": 32,
+  "text": "**For instance,** many universities now offer flexible online courses for working students.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "For instance, many universities now offer flexible online courses for working students.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 10,
+  "total": 32,
+  "text": "**A good example of this would be** how libraries have become community study hubs.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A good example of this would be how libraries have become community study hubs.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 11,
+  "total": 32,
+  "text": "**To illustrate this point,** consider how smartphones have changed the way we take notes.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "To illustrate this point, consider how smartphones have changed the way we take notes.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "例を挙げる",
+  "n": 12,
+  "total": 32,
+  "text": "**Take, for example,** the way carpooling has reduced traffic in many cities.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Take, for example, the way carpooling has reduced traffic in many cities.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "比較・対照",
+  "catNo": 4,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 13,
+  "total": 32,
+  "text": "**On the other hand,** some students clearly prefer studying in a quiet environment.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "On the other hand, some students clearly prefer studying in a quiet environment.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 14,
+  "total": 32,
+  "text": "**In contrast,** older generations often relied more on face-to-face communication.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In contrast, older generations often relied more on face-to-face communication.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 15,
+  "total": 32,
+  "text": "**Compared to** traditional classrooms, online learning offers much greater flexibility.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Compared to traditional classrooms, online learning offers much greater flexibility.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "比較・対照",
+  "n": 16,
+  "total": 32,
+  "text": "**Unlike** group projects, individual assignments allow students to work at their own pace.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Unlike group projects, individual assignments allow students to work at their own pace.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "情報を加える",
+  "catNo": 5,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 17,
+  "total": 32,
+  "text": "**In addition,** regular exercise has been shown to improve concentration significantly.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In addition, regular exercise has been shown to improve concentration significantly.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 18,
+  "total": 32,
+  "text": "**On top of that,** a good mentor can make the learning process far less stressful.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "On top of that, a good mentor can make the learning process far less stressful.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 19,
+  "total": 32,
+  "text": "**Furthermore,** many companies now offer mental health support as part of their benefits.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Furthermore, many companies now offer mental health support as part of their benefits.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "情報を加える",
+  "n": 20,
+  "total": 32,
+  "text": "**Not only that, but** studying with friends can also make learning more enjoyable.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Not only that, but studying with friends can also make learning more enjoyable.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "譲歩する",
+  "catNo": 6,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 21,
+  "total": 32,
+  "text": "**Although this may be true,** there are still some clear drawbacks to consider.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Although this may be true, there are still some clear drawbacks to consider.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 22,
+  "total": 32,
+  "text": "**Even though some people disagree,** I still believe the benefits outweigh the costs.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Even though some people disagree, I still believe the benefits outweigh the costs.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 23,
+  "total": 32,
+  "text": "**While it’s true that** change can be difficult, it often leads to real growth.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "While it’s true that change can be difficult, it often leads to real growth.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "譲歩する",
+  "n": 24,
+  "total": 32,
+  "text": "**Granted,** the new policy has its critics, but overall it seems to be working.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Granted, the new policy has its critics, but overall it seems to be working.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "catNo": 7,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 25,
+  "total": 32,
+  "text": "**According to recent studies,** sleep plays a major role in memory formation.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "According to recent studies, sleep plays a major role in memory formation.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 26,
+  "total": 32,
+  "text": "**As the data suggests,** younger workers tend to value flexibility over salary.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "As the data suggests, younger workers tend to value flexibility over salary.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 27,
+  "total": 32,
+  "text": "**This supports the idea that** early feedback helps students improve faster.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This supports the idea that early feedback helps students improve faster.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "根拠を示す",
+  "n": 28,
+  "total": 32,
+  "text": "**This seems to contradict the claim that** technology always makes us less social.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This seems to contradict the claim that technology always makes us less social.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "catNo": 8,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 29,
+  "total": 32,
+  "text": "**Overall, I believe** the advantages clearly outweigh the disadvantages in this case.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Overall, I believe the advantages clearly outweigh the disadvantages in this case.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 30,
+  "total": 32,
+  "text": "**To sum up,** both approaches have merit, but one tends to work better long-term.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "To sum up, both approaches have merit, but one tends to work better long-term.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 31,
+  "total": 32,
+  "text": "**All things considered,** I would choose the option that offers more flexibility.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "All things considered, I would choose the option that offers more flexibility.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "結論をまとめる",
+  "n": 32,
+  "total": 32,
+  "text": "**In the end,** it really comes down to what each individual values most.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In the end, it really comes down to what each individual values most.",
+    "state": 0
+   },
+   {
+    "hold": 4.5,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "layout": "outro",
+  "pageno": false,
+  "narration": "英語力ノートでは、こうした表現トレーニングを定期的に投稿しています。次の動画もお楽しみに。チャンネル登録してお待ちください。",
+  "chapter": "おわりに",
+  "sub": "表現トレーニングを定期的に投稿中",
+  "next": null,
+  "states": [
+   {
+    "pressed": false
+   },
+   {
+    "pressed": true
+   }
+  ],
+  "timeline": [
+   {
+    "jp": "英語力ノートでは、こうした表現トレーニングを定期的に投稿しています。次の動画もお楽しみに。チャンネル登録してお待ちください。",
+    "state": 0,
+    "reveals": [
+     {
+      "at": "お待ちください",
+      "state": 1
+     }
+    ]
+   }
+  ]
+ }
+]

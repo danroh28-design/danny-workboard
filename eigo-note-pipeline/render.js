@@ -32,6 +32,7 @@ body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:'BIZ UDPGot
 .hl{position:relative;z-index:0;padding:0 8px}
 .hl::after{content:'';position:absolute;z-index:-1;left:-6px;right:-14px;bottom:0.02em;height:0.36em;background:var(--hl);transform:skewX(-14deg) rotate(-0.8deg)}
 .tag{display:inline-block;background:var(--hl);padding:8px 28px;font-family:'Shippori Antique B1',serif;font-size:44px;box-shadow:4px 4px 0 #E9DFC9}
+.frame{font-weight:700;background:linear-gradient(transparent 52%,var(--hl) 52%,var(--hl) 94%,transparent 94%);padding:0 4px}
 .card{background:#FFFFFF;border:4px solid var(--ink);border-radius:24px;box-shadow:0 10px 0 rgba(43,35,32,.08)}
 .sub{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;bottom:44px;max-width:1720px;background:#FFFFFF;border:3px solid var(--ink);
   border-radius:18px;padding:16px 44px;font-size:48px;font-weight:700;line-height:1.35;text-align:center;text-wrap:balance;
@@ -126,6 +127,13 @@ function practiceCard(s, st) {
 }
 
 // ---- Layouts ----
+// Frame phrases are marked **like this** in scene text.
+const marked = (s) => s.replace(/\*\*(.+?)\*\*/g, '<span class="frame">$1</span>');
+
+function loopBadge(s) {
+  return `<div class="dot" style="font-size:34px;color:var(--sub)">${s.loop}周目 / ${s.loops}</div>`;
+}
+
 function layout(s, st) {
   switch (s.layout) {
     case 'chips':
@@ -153,6 +161,37 @@ function layout(s, st) {
       return `<div class="content" style="display:flex;align-items:center;gap:56px">
         <div style="flex:none">${floorPlan(s.n, 660)}</div>
         ${practiceCard(s, st)}
+      </div>`;
+    case 'shadowTitle':
+      return `<div class="content" style="display:flex;align-items:center;justify-content:space-between">
+        <div>
+          <div class="shippori" style="font-size:54px;color:var(--sub)">${s.kicker}</div>
+          <div class="shippori" style="font-size:128px;line-height:1.2;margin-top:16px;white-space:nowrap"><span class="hl">${s.title}</span></div>
+          <div class="yomogi" style="font-size:58px;color:var(--soft);margin-top:40px">${s.sub}</div>
+        </div>
+        <div style="flex:none;margin-right:40px">${LOGO(260)}</div>
+      </div>`;
+    case 'category':
+      return `<div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px">
+        ${loopBadge(s)}
+        <div class="tag" style="font-size:88px;padding:16px 64px">${s.cat}</div>
+        <div class="dot" style="font-size:38px;color:var(--sub)">${s.catNo} / ${s.cats}</div>
+      </div>`;
+    case 'expr':
+      return `<div class="content" style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;gap:28px">
+          <div class="tag" style="font-size:38px;padding:6px 26px">${s.cat}</div>
+          <div class="dot" style="font-size:38px">No.${pad(s.n)}<span style="color:var(--sub)"> / ${s.total}</span></div>
+          <div style="margin-left:auto">${loopBadge(s)}</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 20px 40px">
+          <div lang="en" style="font-size:${s.text.length > 90 ? 64 : 72}px;line-height:1.45;font-weight:400">${marked(s.text)}</div>
+          ${s.ja ? `<div style="font-size:42px;color:var(--soft);line-height:1.55;margin-top:44px;line-break:strict;text-wrap:pretty">${s.ja}</div>` : ''}
+        </div>
+        <div style="position:absolute;right:20px;bottom:0;display:flex;align-items:center;gap:18px;${vis(st.phase === 'shadow')}">
+          <div style="width:64px;height:64px">${ICONS.mic}</div>
+          <div class="yomogi" style="font-size:46px;color:var(--soft)">声に出してくり返そう</div>
+        </div>
       </div>`;
     case 'outro':
       return `<div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:46px">
