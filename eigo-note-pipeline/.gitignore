@@ -1,0 +1,8 @@
+# Generated: synthesized speech cache and every rendered/encoded output.
+tts_cache/
+out/
+node_modules/
+*.mp4
+*.wav
+*.png
+__pycache__/
