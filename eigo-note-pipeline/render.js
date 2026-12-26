@@ -32,7 +32,7 @@ body{margin:0;width:1920px;height:1080px;overflow:hidden;font-family:'BIZ UDPGot
 .hl{background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);padding:0 8px}
 .tag{display:inline-block;background:var(--hl);padding:8px 28px;font-family:'Shippori Antique B1',serif;font-size:44px;box-shadow:4px 4px 0 #E9DFC9}
 .card{background:#FFFFFF;border:4px solid var(--ink);border-radius:24px;box-shadow:0 10px 0 rgba(43,35,32,.08)}
-.sub{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);max-width:1720px;background:#FFFFFF;border:3px solid var(--ink);
+.sub{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;bottom:44px;max-width:1720px;background:#FFFFFF;border:3px solid var(--ink);
   border-radius:18px;padding:16px 44px;font-size:48px;font-weight:700;line-height:1.35;text-align:center;text-wrap:balance;
   box-shadow:0 6px 0 rgba(43,35,32,.08)}
 `;
