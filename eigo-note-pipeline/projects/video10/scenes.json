@@ -1,0 +1,545 @@
+[
+ {
+  "id": 1,
+  "layout": "chips",
+  "fastCut": true,
+  "narration": "",
+  "head": "本番の条件",
+  "chapter": "本番の条件とシナリオ",
+  "items": [
+   {
+    "icon": "doc",
+    "text": "1シナリオ×7文"
+   },
+   {
+    "icon": "timer",
+    "text": "8〜12秒で解答"
+   },
+   {
+    "icon": "once",
+    "text": "音声は1回のみ"
+   }
+  ],
+  "states": [
+   {
+    "shown": 0
+   },
+   {
+    "shown": 1
+   },
+   {
+    "shown": 2
+   },
+   {
+    "shown": 3
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.3,
+    "state": 1,
+    "sfx": "pop"
+   },
+   {
+    "hold": 0.3,
+    "state": 2,
+    "sfx": "pop"
+   },
+   {
+    "hold": 2.0,
+    "state": 3,
+    "sfx": "pop"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "layout": "scenario",
+  "narration": "今日の練習シナリオは「空港でのチェックイン・搭乗案内」です。空港スタッフになったつもりで、案内を繰り返してみましょう。",
+  "tag": "シナリオ",
+  "kicker": "今日の練習",
+  "title": "空港チェックイン・<br>搭乗案内",
+  "sub": "空港スタッフになったつもりで",
+  "note": "※練習用の例です。実際の試験問題ではありません。"
+ },
+ {
+  "id": 3,
+  "layout": "practice",
+  "fastCut": true,
+  "n": 1,
+  "text": "The busiest check-in counters open at four a.m.",
+  "ja": "いちばん混雑するチェックインカウンターは、午前4時に開きます。",
+  "zoneLabel": "Check-in Counter",
+  "recSecs": 8,
+  "narration": "",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "repeat"
+   },
+   {
+    "phase": "text"
+   },
+   {
+    "phase": "trans"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.4,
+    "state": 1
+   },
+   {
+    "en": "The busiest check-in counters open at four a.m.",
+    "state": 1
+   },
+   {
+    "hold": 8,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
+    "en": "The busiest check-in counters open at four a.m.",
+    "state": 3
+   },
+   {
+    "hold": 0.8,
+    "state": 3
+   },
+   {
+    "hold": 3.5,
+    "state": 4
+   }
+  ],
+  "chapter": "文1 Check-in Counter"
+ },
+ {
+  "id": 4,
+  "layout": "practice",
+  "fastCut": true,
+  "n": 2,
+  "text": "If your flight is international, you will need your passport at this counter.",
+  "ja": "国際線をご利用の場合、このカウンターでパスポートが必要です。",
+  "zoneLabel": "Passport Check",
+  "recSecs": 9,
+  "narration": "",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "repeat"
+   },
+   {
+    "phase": "text"
+   },
+   {
+    "phase": "trans"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.4,
+    "state": 1
+   },
+   {
+    "en": "If your flight is international, you will need your passport at this counter.",
+    "state": 1
+   },
+   {
+    "hold": 9,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
+    "en": "If your flight is international, you will need your passport at this counter.",
+    "state": 3
+   },
+   {
+    "hold": 0.8,
+    "state": 3
+   },
+   {
+    "hold": 3.5,
+    "state": 4
+   }
+  ],
+  "chapter": "文2 Passport Check"
+ },
+ {
+  "id": 5,
+  "layout": "practice",
+  "fastCut": true,
+  "n": 3,
+  "text": "You should arrive at the security line at least ninety minutes early.",
+  "ja": "保安検査の列には、少なくとも90分前には着いておきましょう。",
+  "zoneLabel": "Security",
+  "recSecs": 9,
+  "narration": "",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "repeat"
+   },
+   {
+    "phase": "text"
+   },
+   {
+    "phase": "trans"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.4,
+    "state": 1
+   },
+   {
+    "en": "You should arrive at the security line at least ninety minutes early.",
+    "state": 1
+   },
+   {
+    "hold": 9,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
+    "en": "You should arrive at the security line at least ninety minutes early.",
+    "state": 3
+   },
+   {
+    "hold": 0.8,
+    "state": 3
+   },
+   {
+    "hold": 3.5,
+    "state": 4
+   }
+  ],
+  "chapter": "文3 Security"
+ },
+ {
+  "id": 6,
+  "layout": "practice",
+  "fastCut": true,
+  "n": 4,
+  "text": "Gate B12, which is your departure gate, is about a ten-minute walk from the security checkpoint.",
+  "ja": "ご出発のB12ゲートは、保安検査場から歩いて約10分です。",
+  "zoneLabel": "Departure Board",
+  "recSecs": 10,
+  "narration": "",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "repeat"
+   },
+   {
+    "phase": "text"
+   },
+   {
+    "phase": "trans"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.4,
+    "state": 1
+   },
+   {
+    "en": "Gate B12, which is your departure gate, is about a ten-minute walk from the security checkpoint.",
+    "state": 1
+   },
+   {
+    "hold": 10,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
+    "en": "Gate B12, which is your departure gate, is about a ten-minute walk from the security checkpoint.",
+    "state": 3
+   },
+   {
+    "hold": 0.8,
+    "state": 3
+   },
+   {
+    "hold": 3.5,
+    "state": 4
+   }
+  ],
+  "chapter": "文4 Departure Board"
+ },
+ {
+  "id": 7,
+  "layout": "practice",
+  "fastCut": true,
+  "n": 5,
+  "text": "Your boarding pass will be scanned twice by airline staff before you reach the gate.",
+  "ja": "搭乗券は、ゲートに着くまでに航空会社のスタッフが2回スキャンします。",
+  "zoneLabel": "Boarding Pass Scan",
+  "recSecs": 10,
+  "narration": "",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "repeat"
+   },
+   {
+    "phase": "text"
+   },
+   {
+    "phase": "trans"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.4,
+    "state": 1
+   },
+   {
+    "en": "Your boarding pass will be scanned twice by airline staff before you reach the gate.",
+    "state": 1
+   },
+   {
+    "hold": 10,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
+    "en": "Your boarding pass will be scanned twice by airline staff before you reach the gate.",
+    "state": 3
+   },
+   {
+    "hold": 0.8,
+    "state": 3
+   },
+   {
+    "hold": 3.5,
+    "state": 4
+   }
+  ],
+  "chapter": "文5 Boarding Pass Scan"
+ },
+ {
+  "id": 8,
+  "layout": "practice",
+  "fastCut": true,
+  "n": 6,
+  "text": "The earlier you arrive at the gate, the better your chance of getting a good seat.",
+  "ja": "ゲートに早く着くほど、良い席を取れる可能性が高くなります。",
+  "zoneLabel": "Gate B12",
+  "recSecs": 10,
+  "narration": "",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "repeat"
+   },
+   {
+    "phase": "text"
+   },
+   {
+    "phase": "trans"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.4,
+    "state": 1
+   },
+   {
+    "en": "The earlier you arrive at the gate, the better your chance of getting a good seat.",
+    "state": 1
+   },
+   {
+    "hold": 10,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
+    "en": "The earlier you arrive at the gate, the better your chance of getting a good seat.",
+    "state": 3
+   },
+   {
+    "hold": 0.8,
+    "state": 3
+   },
+   {
+    "hold": 3.5,
+    "state": 4
+   }
+  ],
+  "chapter": "文6 Gate B12"
+ },
+ {
+  "id": 9,
+  "layout": "practice",
+  "fastCut": true,
+  "n": 7,
+  "text": "Despite having a confirmed seat and an assigned boarding group, passengers who check in late may still be asked to gate-check their carry-on bags.",
+  "ja": "座席と搭乗グループが確定していても、チェックインが遅れた乗客は、機内持ち込み手荷物をゲートで預けるよう求められることがあります。",
+  "zoneLabel": "Gate Bag Check",
+  "recSecs": 12,
+  "narration": "",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "repeat"
+   },
+   {
+    "phase": "text"
+   },
+   {
+    "phase": "trans"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.4,
+    "state": 1
+   },
+   {
+    "en": "Despite having a confirmed seat and an assigned boarding group, passengers who check in late may still be asked to gate-check their carry-on bags.",
+    "state": 1
+   },
+   {
+    "hold": 12,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
+    "en": "Despite having a confirmed seat and an assigned boarding group, passengers who check in late may still be asked to gate-check their carry-on bags.",
+    "state": 3
+   },
+   {
+    "hold": 0.8,
+    "state": 3
+   },
+   {
+    "hold": 5.0,
+    "state": 4
+   }
+  ],
+  "chapter": "文7 Gate Bag Check"
+ },
+ {
+  "id": 10,
+  "layout": "outro",
+  "narration": "英語力ノートでは、こうした実践的な練習を定期的に投稿しています。次の実践編もお楽しみに。チャンネル登録してお待ちください。",
+  "sub": "実践的な練習を定期的に投稿中",
+  "next": "実践編",
+  "states": [
+   {
+    "pressed": false
+   },
+   {
+    "pressed": true
+   }
+  ],
+  "timeline": [
+   {
+    "jp": "英語力ノートでは、こうした実践的な練習を定期的に投稿しています。次の実践編もお楽しみに。チャンネル登録してお待ちください。",
+    "state": 0,
+    "reveals": [
+     {
+      "at": "お待ちください",
+      "state": 1
+     }
+    ]
+   }
+  ],
+  "chapter": "次回予告"
+ }
+]

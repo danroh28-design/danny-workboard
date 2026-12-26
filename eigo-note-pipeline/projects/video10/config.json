@@ -1,0 +1,74 @@
+{
+ "name": "video10",
+ "loudness": "linear",
+ "floorPlan": {
+  "zones": [
+   {
+    "n": 1,
+    "label": "Check-in Counter",
+    "x": 40,
+    "y": 40,
+    "w": 380,
+    "h": 120,
+    "counter": true
+   },
+   {
+    "n": 2,
+    "label": "Passport<br>Check",
+    "x": 440,
+    "y": 40,
+    "w": 320,
+    "h": 120
+   },
+   {
+    "n": 3,
+    "label": "Security",
+    "x": 40,
+    "y": 180,
+    "w": 260,
+    "h": 120
+   },
+   {
+    "n": 4,
+    "label": "Departure<br>Board",
+    "x": 40,
+    "y": 320,
+    "w": 260,
+    "h": 130,
+    "dashed": true
+   },
+   {
+    "label": "Waiting Area",
+    "x": 320,
+    "y": 180,
+    "w": 440,
+    "h": 270,
+    "tables": true
+   },
+   {
+    "n": 5,
+    "label": "Boarding<br>Pass Scan",
+    "x": 40,
+    "y": 470,
+    "w": 240,
+    "h": 100
+   },
+   {
+    "n": 6,
+    "label": "Gate B12",
+    "x": 300,
+    "y": 470,
+    "w": 240,
+    "h": 100
+   },
+   {
+    "n": 7,
+    "label": "Gate Bag<br>Check",
+    "x": 560,
+    "y": 470,
+    "w": 200,
+    "h": 100
+   }
+  ]
+ }
+}

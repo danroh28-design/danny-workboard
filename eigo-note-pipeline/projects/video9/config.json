@@ -1,0 +1,74 @@
+{
+ "name": "video9",
+ "loudness": "linear",
+ "floorPlan": {
+  "zones": [
+   {
+    "n": 1,
+    "label": "Reservation<br>Desk",
+    "x": 40,
+    "y": 40,
+    "w": 240,
+    "h": 120
+   },
+   {
+    "n": 5,
+    "label": "Host<br>Stand",
+    "x": 300,
+    "y": 40,
+    "w": 200,
+    "h": 120
+   },
+   {
+    "n": 7,
+    "label": "Entrance",
+    "x": 520,
+    "y": 40,
+    "w": 240,
+    "h": 120
+   },
+   {
+    "n": 2,
+    "label": "Dining Tables",
+    "x": 40,
+    "y": 180,
+    "w": 440,
+    "h": 270,
+    "tables": true
+   },
+   {
+    "n": 4,
+    "label": "Server<br>Station",
+    "x": 500,
+    "y": 180,
+    "w": 260,
+    "h": 120
+   },
+   {
+    "n": 6,
+    "label": "Menu Board",
+    "x": 500,
+    "y": 320,
+    "w": 260,
+    "h": 130,
+    "dashed": true
+   },
+   {
+    "n": 3,
+    "label": "Kitchen Pass",
+    "x": 40,
+    "y": 470,
+    "w": 500,
+    "h": 100,
+    "counter": true
+   },
+   {
+    "label": "Kitchen",
+    "x": 560,
+    "y": 470,
+    "w": 200,
+    "h": 100
+   }
+  ]
+ }
+}

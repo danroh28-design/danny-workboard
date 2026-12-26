@@ -1,0 +1,22 @@
+{"name": "video10",
+ "title": "空港チェックイン・<br>搭乗案内",
+ "sub": "空港スタッフになったつもりで",
+ "scenarioNarr": "今日の練習シナリオは「空港でのチェックイン・搭乗案内」です。空港スタッフになったつもりで、案内を繰り返してみましょう。",
+ "thumbSub": "空港チェックイン・搭乗｜回答8〜12秒",
+ "sentences": [
+  ["The busiest check-in counters open at four a.m.", "いちばん混雑するチェックインカウンターは、午前4時に開きます。", "Check-in Counter"],
+  ["If your flight is international, you will need your passport at this counter.", "国際線をご利用の場合、このカウンターでパスポートが必要です。", "Passport Check"],
+  ["You should arrive at the security line at least ninety minutes early.", "保安検査の列には、少なくとも90分前には着いておきましょう。", "Security"],
+  ["Gate B12, which is your departure gate, is about a ten-minute walk from the security checkpoint.", "ご出発のB12ゲートは、保安検査場から歩いて約10分です。", "Departure Board"],
+  ["Your boarding pass will be scanned twice by airline staff before you reach the gate.", "搭乗券は、ゲートに着くまでに航空会社のスタッフが2回スキャンします。", "Boarding Pass Scan"],
+  ["The earlier you arrive at the gate, the better your chance of getting a good seat.", "ゲートに早く着くほど、良い席を取れる可能性が高くなります。", "Gate B12"],
+  ["Despite having a confirmed seat and an assigned boarding group, passengers who check in late may still be asked to gate-check their carry-on bags.", "座席と搭乗グループが確定していても、チェックインが遅れた乗客は、機内持ち込み手荷物をゲートで預けるよう求められることがあります。", "Gate Bag Check"]],
+ "zones": [
+  {"n": 1, "label": "Check-in Counter", "x": 40, "y": 40, "w": 380, "h": 120, "counter": true},
+  {"n": 2, "label": "Passport<br>Check", "x": 440, "y": 40, "w": 320, "h": 120},
+  {"n": 3, "label": "Security", "x": 40, "y": 180, "w": 260, "h": 120},
+  {"n": 4, "label": "Departure<br>Board", "x": 40, "y": 320, "w": 260, "h": 130, "dashed": true},
+  {"label": "Waiting Area", "x": 320, "y": 180, "w": 440, "h": 270, "tables": true},
+  {"n": 5, "label": "Boarding<br>Pass Scan", "x": 40, "y": 470, "w": 240, "h": 100},
+  {"n": 6, "label": "Gate B12", "x": 300, "y": 470, "w": 240, "h": 100},
+  {"n": 7, "label": "Gate Bag<br>Check", "x": 560, "y": 470, "w": 200, "h": 100}]}

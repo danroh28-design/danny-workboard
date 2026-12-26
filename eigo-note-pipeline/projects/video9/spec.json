@@ -1,0 +1,22 @@
+{"name": "video9",
+ "title": "レストランでの<br>予約・注文案内",
+ "sub": "レストランスタッフになったつもりで",
+ "scenarioNarr": "今日の練習シナリオは「レストランでの予約・注文案内」です。レストランスタッフになったつもりで、案内を繰り返してみましょう。",
+ "thumbSub": "レストラン予約・注文｜回答8〜12秒",
+ "sentences": [
+  ["You might want to reserve a table in advance.", "前もってテーブルを予約しておくとよいかもしれません。", "Reservation Desk"],
+  ["With your reservation confirmed, a table will be ready for you.", "予約が確定していれば、お席をご用意してお待ちしています。", "Dining Tables"],
+  ["The dish that arrives first is usually the appetizer you ordered.", "最初に運ばれてくる料理は、たいていご注文の前菜です。", "Kitchen Pass"],
+  ["Your order is usually taken directly by the server assigned to your table.", "ご注文はたいてい、テーブル担当のサーバーが直接うかがいます。", "Server Station"],
+  ["It is usually the host, not the server, who decides which table you are seated at.", "どのテーブルに案内するかを決めるのは、たいていサーバーではなくホストです。", "Host Stand"],
+  ["If you are not sure what a dish contains, just ask your server directly.", "料理に何が入っているかわからなければ、サーバーに直接聞いてください。", "Menu Board"],
+  ["While the restaurant does not require a dress code, most guests still choose to dress a little more formally for dinner.", "このレストランにドレスコードはありませんが、それでもほとんどのお客様はディナーに少しフォーマルな服装を選びます。", "Entrance"]],
+ "zones": [
+  {"n": 1, "label": "Reservation<br>Desk", "x": 40, "y": 40, "w": 240, "h": 120},
+  {"n": 5, "label": "Host<br>Stand", "x": 300, "y": 40, "w": 200, "h": 120},
+  {"n": 7, "label": "Entrance", "x": 520, "y": 40, "w": 240, "h": 120},
+  {"n": 2, "label": "Dining Tables", "x": 40, "y": 180, "w": 440, "h": 270, "tables": true},
+  {"n": 4, "label": "Server<br>Station", "x": 500, "y": 180, "w": 260, "h": 120},
+  {"n": 6, "label": "Menu Board", "x": 500, "y": 320, "w": 260, "h": 130, "dashed": true},
+  {"n": 3, "label": "Kitchen Pass", "x": 40, "y": 470, "w": 500, "h": 100, "counter": true},
+  {"label": "Kitchen", "x": 560, "y": 470, "w": 200, "h": 100}]}
