@@ -12,10 +12,6 @@
     "text": "1シナリオ×7文"
    },
    {
-    "icon": "timer",
-    "text": "8〜12秒で解答"
-   },
-   {
     "icon": "once",
     "text": "音声は1回のみ"
    }
@@ -29,9 +25,6 @@
    },
    {
     "shown": 2
-   },
-   {
-    "shown": 3
    }
   ],
   "timeline": [
@@ -45,13 +38,8 @@
     "sfx": "pop"
    },
    {
-    "hold": 0.3,
+    "hold": 1.2,
     "state": 2,
-    "sfx": "pop"
-   },
-   {
-    "hold": 2.0,
-    "state": 3,
     "sfx": "pop"
    }
   ]

@@ -18,14 +18,14 @@ def rec_secs(en):
 
 
 def build(spec):
-    # Scene 1: no narration; three chips pop in 0.3 s apart (UI pop only); held 2.0 s so the scene runs ~4.6 s.
+    # Scene 1: no narration; two chips pop in 0.3 s apart (UI pop only), no response-time figure anywhere.
+    # Held 1.2 s after the second chip so the scene runs ~3.5 s (spec: 3-4 s).
     chips = {"id": 1, "layout": "chips", "fastCut": True, "narration": "", "head": "本番の条件",
              "chapter": "本番の条件とシナリオ",
-             "items": [{"icon": "doc", "text": "1シナリオ×7文"}, {"icon": "timer", "text": "8〜12秒で解答"},
-                       {"icon": "once", "text": "音声は1回のみ"}],
-             "states": [{"shown": k} for k in range(4)],
+             "items": [{"icon": "doc", "text": "1シナリオ×7文"}, {"icon": "once", "text": "音声は1回のみ"}],
+             "states": [{"shown": k} for k in range(3)],
              "timeline": [{"hold": 0.8, "state": 0}, {"hold": 0.3, "state": 1, "sfx": "pop"},
-                          {"hold": 0.3, "state": 2, "sfx": "pop"}, {"hold": 2.0, "state": 3, "sfx": "pop"}]}
+                          {"hold": 1.2, "state": 2, "sfx": "pop"}]}
     scenario = {"id": 2, "layout": "scenario", "narration": spec["scenarioNarr"], "tag": "シナリオ", "kicker": "今日の練習",
                 "title": spec["title"], "sub": spec["sub"], "note": "※練習用の例です。実際の試験問題ではありません。"}
     scenes = [chips, scenario]
