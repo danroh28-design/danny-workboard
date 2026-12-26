@@ -54,7 +54,7 @@ def main():
     spec = json.load(open(os.path.join(d, "spec.json"), encoding="utf-8"))
     scenes = build(spec)
     json.dump(scenes, open(os.path.join(d, "scenes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    config = {"name": spec["name"], "loudness": "linear", "bgm": {"style": "ambient", "gainDb": -9}}
+    config = {"name": spec["name"], "loudness": "linear", "bgm": {"style": "ambient", "gainDb": -11}}
     json.dump(config, open(os.path.join(d, "config.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(spec["name"], len(scenes), "scenes")
 

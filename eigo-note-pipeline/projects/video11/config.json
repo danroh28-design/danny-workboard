@@ -3,6 +3,6 @@
  "loudness": "linear",
  "bgm": {
   "style": "ambient",
-  "gainDb": -9
+  "gainDb": -11
  }
 }
