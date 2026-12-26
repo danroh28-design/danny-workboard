@@ -3,7 +3,7 @@
 Structure: title (one Japanese line) -> loop 1 (English audio + Japanese text on screen) -> loops 2..N (English only)
 -> outro. Each category opens with a short silent name card. Per item: English TTS once, then a silent window for
 shadowing; no scenario, no countdown, no "practice example" notice. Frame phrases are marked **like this** in the
-spec and drawn bold on a highlighter. Low-key BGM comes from config "bgm".
+spec and drawn bold on a highlighter. Optional low-key BGM: spec "bgm" (passed to config).
 spec.json: {name, titleNarr, outroNarr, loops, categories: [{ja, items: [[en_with_**frame**, ja], ...]}], thumb}
 Usage: python3 gen_shadowing.py projects/video11
 """
@@ -54,7 +54,9 @@ def main():
     spec = json.load(open(os.path.join(d, "spec.json"), encoding="utf-8"))
     scenes = build(spec)
     json.dump(scenes, open(os.path.join(d, "scenes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    config = {"name": spec["name"], "loudness": "linear", "bgm": {"style": "ambient", "gainDb": -11}}
+    config = {"name": spec["name"], "loudness": "linear"}
+    if spec.get("bgm"):  # e.g. {"style": "ambient", "gainDb": -11}; video11 ships without BGM
+        config["bgm"] = spec["bgm"]
     json.dump(config, open(os.path.join(d, "config.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(spec["name"], len(scenes), "scenes")
 
