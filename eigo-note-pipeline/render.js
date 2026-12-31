@@ -55,6 +55,8 @@ const ICONS = {
   timer: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="66" r="40"/><path d="M60 66V44M48 12h24M60 12v14M92 34l8-8"/></svg>`,
   once: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 46h18l24-20v68L40 74H22z"/><path d="M80 44c8 8 8 24 0 32M92 32c16 16 16 40 0 56"/></svg>`,
   ear: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M40 52a26 26 0 1 1 46 16c-8 9-14 13-14 24a14 14 0 0 1-26 6"/><path d="M54 54a10 10 0 1 1 18 6"/><path d="M18 40c-5 10-5 22 0 32" opacity=".5"/><path d="M8 32c-8 16-8 32 0 48" opacity=".3"/></svg>`,
+  interview: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="14"/><path d="M14 92c2-18 12-28 26-28s24 10 26 28"/><path d="M70 22h36v26H86l-10 10V48h-6z"/></svg>`,
+  score: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="14" width="76" height="92" rx="10"/><path d="M40 44l8 8 16-18M40 76h40M40 90h26"/></svg>`,
   mic: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="44" y="12" width="32" height="58" rx="16"/><path d="M28 56a32 32 0 0 0 64 0M60 88v18M44 106h32"/></svg>`,
 };
 
@@ -87,6 +89,56 @@ function floorPlan(current, width) {
 }
 
 // ---- Practice card ----
+
+// Interviewer bust (line drawing, brand ink) for Take an Interview scenes.
+function interviewer(w, talking) {
+  const waves = talking ? `<path d="M196 92c10 10 10 30 0 40M212 78c18 18 18 50 0 68" stroke="#2B2320" stroke-width="6" stroke-linecap="round" fill="none"/>` : '';
+  return `<svg viewBox="0 0 240 240" width="${w}" aria-hidden="true">
+    <circle cx="120" cy="120" r="112" fill="#FFF6CF" stroke="#2B2320" stroke-width="5"/>
+    <path d="M52 214c6-40 32-62 68-62s62 22 68 62" fill="#FFFFFF" stroke="#2B2320" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M104 152l16 22 16-22" fill="none" stroke="#2B2320" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="120" cy="96" r="38" fill="#FFFFFF" stroke="#2B2320" stroke-width="6"/>
+    <path d="M84 88c4-26 22-36 38-36 20 0 34 12 36 34-14-4-30-12-38-22-8 12-20 20-36 24z" fill="#2B2320"/>
+    <circle cx="106" cy="100" r="4" fill="#2B2320"/><circle cx="134" cy="100" r="4" fill="#2B2320"/>
+    <path d="M108 118c8 6 16 6 24 0" fill="none" stroke="#2B2320" stroke-width="5" stroke-linecap="round"/>
+    ${waves}
+  </svg>`;
+}
+
+// Hiking-club scene for the interview theme (mountains, flag, trail).
+function clubIllustration(w) {
+  return `<svg viewBox="0 0 700 520" width="${w}" aria-hidden="true" fill="none" stroke="#2B2320" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="10" y="10" width="680" height="500" rx="28" fill="#FFFFFF" stroke-width="5"/>
+    <circle cx="560" cy="120" r="46" fill="#FFE066"/>
+    <path d="M40 440L250 150l90 120 70-90 250 260z" fill="#FFF6CF"/>
+    <path d="M250 150l40 56-28-6-24 22-20-26-22 10z" fill="#FFFFFF"/>
+    <path d="M250 150V92l44 14-44 14"/>
+    <path d="M120 440c60-40 120-50 170-90s100-40 150-60" stroke-dasharray="4 18" stroke-width="7"/>
+    <circle cx="300" cy="350" r="14" fill="#FFFFFF"/><path d="M300 364v34M300 376l-16 14M300 376l16 10M300 398l-12 24M300 398l12 24"/>
+    <circle cx="350" cy="330" r="14" fill="#FFFFFF"/><path d="M350 344v34M350 356l-16 10M350 356l16 14M350 378l-12 24M350 378l12 24"/>
+    <path d="M40 440h620" stroke-width="5"/>
+  </svg>`;
+}
+
+// Recording panel: red REC light, mic, level meter; meter bars vary per second (seeded by seconds left).
+function recPanel(timer, active) {
+  const left = timer ? timer[0] : 0;
+  let seed = (left * 9301 + 49297) % 233280;
+  const bars = Array.from({ length: 14 }, (_, i) => {
+    seed = (seed * 9301 + 49297) % 233280;
+    const h = active ? 18 + (seed / 233280) * 86 * (0.55 + 0.45 * Math.sin(i / 2.2)) : 10;
+    return `<rect x="${i * 26}" y="${110 - h}" width="16" height="${h}" rx="5" fill="${h > 80 ? '#2B2320' : '#8A8276'}"/>`;
+  }).join('');
+  return `<div style="display:flex;align-items:center;gap:40px">
+    <div style="width:120px;height:120px;flex:none">${ICONS.mic}</div>
+    <div>
+      <div style="display:flex;align-items:center;gap:16px;font-size:40px;font-weight:700;${active ? '' : 'opacity:.35'}">
+        <span style="width:30px;height:30px;border-radius:50%;background:${active ? '#B6342B' : '#8A8276'};display:inline-block"></span>REC</div>
+      <svg viewBox="0 0 360 110" width="360" height="110" style="margin-top:14px" aria-hidden="true">${bars}</svg>
+    </div>
+  </div>`;
+}
+
 function recTimer(timer) {
   const [left, total] = timer || [0, 1];
   return `<div style="text-align:right">
@@ -113,7 +165,7 @@ function practiceCard(s, st) {
   if (phase === 'ready') body = `<div class="dot" style="font-size:72px;color:var(--sub)">? ? ?</div>`;
   else if (phase === 'listen' || phase === 'repeat') body = promptRow(phase)
     + (phase === 'repeat' ? `<div style="position:absolute;right:56px;bottom:48px">${recTimer(st.timer)}</div>` : '');
-  else body = `<div lang="en" style="font-size:${s.text.length > 90 ? 42 : 50}px;font-weight:700;line-height:1.4">${s.text}</div>
+  else body = `<div lang="en" style="font-size:${s.text.length > 90 ? 42 : 50}px;font-weight:700;line-height:1.4">${en(s.text)}</div>
     ${phase === 'trans' ? `<div style="font-size:${s.ja.length > 50 ? 30 : 34}px;color:var(--soft);line-height:1.5;margin-top:20px;line-break:strict;text-wrap:pretty">${s.ja}</div>` : ''}`;
   const active = phase === 'listen' || phase === 'repeat';
   return `<div class="card" style="flex:none;position:relative;width:820px;height:660px;padding:48px 56px;display:flex;flex-direction:column;justify-content:center;${active ? 'background:#FFFBEA;' : ''}">
@@ -128,7 +180,9 @@ function practiceCard(s, st) {
 
 // ---- Layouts ----
 // Frame phrases are marked **like this** in scene text.
-const marked = (s) => s.replace(/\*\*(.+?)\*\*/g, '<span class="frame">$1</span>');
+// BIZ UDPGothic draws ’ full-width ("I’ m"); English text on screen uses the straight apostrophe instead.
+const en = (s) => s.replace(/’/g, "'");
+const marked = (s) => en(s).replace(/\*\*(.+?)\*\*/g, '<span class="frame">$1</span>');
 
 function loopBadge(s) {
   return `<div class="dot" style="font-size:34px;color:var(--sub)">${s.loop}周目 / ${s.loops}</div>`;
@@ -136,6 +190,74 @@ function loopBadge(s) {
 
 function layout(s, st) {
   switch (s.layout) {
+    case 'keypoints':
+      return `<div class="content" style="display:flex;flex-direction:column;justify-content:center">
+        <div lang="en" class="shippori" style="font-size:84px"><span class="hl">${s.head}</span></div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:70px">
+          ${s.items.map((it, i) => `<div class="card" style="${vis(st.shown === undefined || i < st.shown)}padding:52px 40px;text-align:center">
+            <div style="width:110px;height:110px;margin:0 auto">${ICONS[it.icon]}</div>
+            <div class="shippori" style="font-size:52px;margin-top:28px;white-space:nowrap">${it.big}</div>
+            <div style="font-size:36px;font-weight:700;margin-top:18px;line-height:1.45">${it.text}</div>
+          </div>`).join('')}
+        </div>
+      </div>`;
+    case 'theme':
+      return `<div class="content" style="display:flex;align-items:center;gap:70px">
+        <div style="flex:none">${clubIllustration(700)}</div>
+        <div style="flex:1">
+          <div class="tag">${s.tag}</div>
+          <div class="shippori" style="font-size:50px;color:var(--sub);margin-top:40px">${s.kicker}</div>
+          <div class="shippori" style="font-size:72px;line-height:1.3;margin-top:10px;white-space:nowrap">${s.title}</div>
+          <div class="yomogi" style="font-size:46px;color:var(--soft);margin-top:34px">${s.sub}</div>
+          <div style="font-size:30px;color:var(--sub);margin-top:46px">${s.note}</div>
+        </div>
+      </div>`;
+    case 'interview': {
+      const ph = st.phase;  // ready | listen | answer | done
+      const left = st.timer ? st.timer[0] : (ph === 'done' ? 0 : s.answerSecs);
+      return `<div class="content" style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div style="display:flex;align-items:baseline;gap:16px"><span lang="en" class="shippori" style="font-size:52px">Question</span>
+            <span class="dot" style="font-size:72px;line-height:1">${s.n}</span><span class="dot" style="font-size:40px;color:var(--sub)">/ ${s.of}</span></div>
+          <div class="dot" style="font-size:96px;line-height:1;${ph === 'answer' || ph === 'done' ? '' : 'color:var(--sub)'}">0:${pad(left)}</div>
+        </div>
+        <div style="flex:1;display:flex;align-items:center;gap:70px">
+          <div class="card" style="flex:none;width:560px;height:600px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;${ph === 'listen' ? 'background:#FFFBEA;' : ''}">
+            ${interviewer(340, ph === 'listen')}
+            <div lang="en" style="font-size:36px;font-weight:700">Interviewer</div>
+            <div class="yomogi" style="font-size:36px;color:var(--soft);${vis(ph === 'listen')}">質問を聞き取ろう</div>
+          </div>
+          <div class="card" style="flex:1;height:600px;padding:56px 64px;display:flex;flex-direction:column;justify-content:center;gap:44px;${ph === 'answer' ? 'background:#FFFBEA;' : ''}">
+            ${recPanel(st.timer, ph === 'answer')}
+            <div style="${vis(ph === 'answer' || ph === 'done')}">
+              <div lang="en" style="font-size:44px;font-weight:700;line-height:1.4">${en(s.question)}</div>
+            </div>
+            <div class="yomogi" style="font-size:44px;color:var(--soft)">${ph === 'answer' ? '声に出して答えよう' : ph === 'done' ? 'ここまで！' : '&nbsp;'}</div>
+          </div>
+        </div>
+      </div>`;
+    }
+    case 'answersTitle':
+      return `<div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px">
+        <div class="tag" style="font-size:96px;padding:18px 72px">${s.title}</div>
+        <div class="yomogi" style="font-size:52px;color:var(--soft)">${s.sub}</div>
+      </div>`;
+    case 'answer': {
+      const k = st.k === undefined ? -1 : st.k;
+      return `<div class="content" style="display:flex;flex-direction:column">
+        <div style="display:flex;align-items:baseline;gap:18px">
+          <div class="tag" style="font-size:36px;padding:6px 24px">模範解答</div>
+          <span lang="en" class="shippori" style="font-size:44px">Q${s.n}</span>
+          <span lang="en" style="font-size:34px;font-weight:700;color:var(--soft)">${en(s.question)}</span>
+        </div>
+        <div lang="en" style="flex:1;font-size:${s.big ? 32 : 34}px;line-height:1.5;margin-top:30px;color:var(--sub)">
+          ${s.sentences.map((x, i) => `<span style="${i === k ? 'color:var(--ink);font-weight:700' : ''}">${en(x[0])}</span>`).join(' ')}
+        </div>
+        <div style="flex:none;min-height:150px;border-top:4px dashed var(--rule);padding-top:22px;font-size:40px;font-weight:700;line-height:1.45;line-break:strict;text-wrap:pretty">
+          ${k >= 0 ? s.sentences[k][1] : ''}
+        </div>
+      </div>`;
+    }
     case 'chips':
       return `<div class="content" style="display:flex;flex-direction:column;justify-content:center">
         <div class="shippori" style="font-size:84px"><span class="hl">${s.head}</span></div>

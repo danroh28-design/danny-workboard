@@ -1,0 +1,687 @@
+[
+ {
+  "id": 1,
+  "layout": "chips",
+  "fastCut": true,
+  "narration": "",
+  "head": "本番の条件",
+  "chapter": "本番の条件とテーマ",
+  "items": [
+   {
+    "icon": "doc",
+    "text": "1インタビュー×4問"
+   },
+   {
+    "icon": "once",
+    "text": "音声は1回のみ"
+   }
+  ],
+  "states": [
+   {
+    "shown": 0
+   },
+   {
+    "shown": 1
+   },
+   {
+    "shown": 2
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.8,
+    "state": 0
+   },
+   {
+    "hold": 0.3,
+    "state": 1,
+    "sfx": "pop"
+   },
+   {
+    "hold": 1.2,
+    "state": 2,
+    "sfx": "pop"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "layout": "keypoints",
+  "fastCut": true,
+  "narration": "今日はiBT新形式Speakingのもう一つのタスク、Take an Interviewを練習します。事前録音された面接官との模擬対話形式で、1つのインタビューの中で4つの質問に答えます。採点はAIによる分析と、ETS公認の採点者による評価を組み合わせて行われます。",
+  "head": "Take an Interview",
+  "items": [
+   {
+    "icon": "interview",
+    "big": "模擬対話",
+    "text": "事前録音された<br>面接官と"
+   },
+   {
+    "icon": "doc",
+    "big": "1インタビュー×4問",
+    "text": "1つのテーマで<br>4つの質問"
+   },
+   {
+    "icon": "score",
+    "big": "AI＋採点者",
+    "text": "AIの分析と<br>ETS公認の採点者"
+   }
+  ],
+  "states": [
+   {
+    "shown": 0
+   },
+   {
+    "shown": 1
+   },
+   {
+    "shown": 2
+   },
+   {
+    "shown": 3
+   }
+  ],
+  "timeline": [
+   {
+    "jp": "今日はiBT新形式Speakingのもう一つのタスク、Take an Interviewを練習します。事前録音された面接官との模擬対話形式で、1つのインタビューの中で4つの質問に答えます。採点はAIによる分析と、ETS公認の採点者による評価を組み合わせて行われます。",
+    "state": 0,
+    "reveals": [
+     {
+      "at": "事前録音",
+      "state": 1
+     },
+     {
+      "at": "1つのインタビュー",
+      "state": 2
+     },
+     {
+      "at": "採点は",
+      "state": 3
+     }
+    ]
+   },
+   {
+    "hold": 0.6,
+    "state": 3
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "layout": "theme",
+  "narration": "今日のインタビューのテーマは「サークル活動の経験」です。自分がそのサークルのメンバーになったつもりで、質問に答えてみましょう。",
+  "tag": "インタビュー",
+  "kicker": "今日のテーマ",
+  "title": "サークル活動の経験",
+  "sub": "メンバーになったつもりで",
+  "note": "※練習用の例です。実際の試験問題ではありません。",
+  "timeline": [
+   {
+    "jp": "今日のインタビューのテーマは「サークル活動の経験」です。自分がそのサークルのメンバーになったつもりで、質問に答えてみましょう。",
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "layout": "interview",
+  "fastCut": true,
+  "n": 1,
+  "of": 4,
+  "question": "Can you tell me about a club or group activity you’ve been part of?",
+  "answerSecs": 45,
+  "narration": "",
+  "chapter": "Q1",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "answer"
+   },
+   {
+    "phase": "done"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "hold": 0.3,
+    "state": 1
+   },
+   {
+    "en": "Can you tell me about a club or group activity you’ve been part of?",
+    "state": 1
+   },
+   {
+    "hold": 45,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 1.0,
+    "state": 3
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "layout": "interview",
+  "fastCut": true,
+  "n": 2,
+  "of": 4,
+  "question": "What made you decide to join that club?",
+  "answerSecs": 45,
+  "narration": "",
+  "chapter": "Q2",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "answer"
+   },
+   {
+    "phase": "done"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "hold": 0.3,
+    "state": 1
+   },
+   {
+    "en": "What made you decide to join that club?",
+    "state": 1
+   },
+   {
+    "hold": 45,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 1.0,
+    "state": 3
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "layout": "interview",
+  "fastCut": true,
+  "n": 3,
+  "of": 4,
+  "question": "Can you describe a memorable experience you had with that club?",
+  "answerSecs": 45,
+  "narration": "",
+  "chapter": "Q3",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "answer"
+   },
+   {
+    "phase": "done"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "hold": 0.3,
+    "state": 1
+   },
+   {
+    "en": "Can you describe a memorable experience you had with that club?",
+    "state": 1
+   },
+   {
+    "hold": 45,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 1.0,
+    "state": 3
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "layout": "interview",
+  "fastCut": true,
+  "n": 4,
+  "of": 4,
+  "question": "What did you learn from being part of that club?",
+  "answerSecs": 45,
+  "narration": "",
+  "chapter": "Q4",
+  "states": [
+   {
+    "phase": "ready"
+   },
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "answer"
+   },
+   {
+    "phase": "done"
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "hold": 0.3,
+    "state": 1
+   },
+   {
+    "en": "What did you learn from being part of that club?",
+    "state": 1
+   },
+   {
+    "hold": 45,
+    "rec": true,
+    "state": 2
+   },
+   {
+    "hold": 1.0,
+    "state": 3
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "layout": "answersTitle",
+  "narration": "",
+  "title": "模範解答",
+  "sub": "4つの質問の解答例",
+  "chapter": "模範解答 Q1",
+  "timeline": [
+   {
+    "hold": 1.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "layout": "answer",
+  "n": 1,
+  "question": "Can you tell me about a club or group activity you’ve been part of?",
+  "sentences": [
+   [
+    "I was part of my university’s hiking club for about two years, and it’s actually one of the activities I’m most proud of from my college life.",
+    "大学の登山サークルに約2年間所属していて、実は大学生活でいちばん誇りに思っている活動の一つです。"
+   ],
+   [
+    "We organized trips to nearby mountains almost every month, usually leaving early on Saturday mornings so we could reach the summit before noon.",
+    "ほぼ毎月近くの山への山行を企画し、たいてい土曜の朝早くに出発して、昼前に山頂に着くようにしていました。"
+   ],
+   [
+    "The club had around thirty members, ranging from complete beginners to experienced hikers, so there was always someone willing to help if you were struggling on a steep section.",
+    "サークルには全くの初心者から経験豊富な人まで約30人のメンバーがいたので、急な区間で苦労していると、いつも誰かが手を貸してくれました。"
+   ],
+   [
+    "What made it special wasn’t just the exercise, but the chance to get outdoors and meet people from completely different majors that I probably never would have talked to otherwise.",
+    "特別だったのは運動そのものだけでなく、外に出て、普段ならおそらく話すこともなかった全く違う専攻の人たちと出会えたことです。"
+   ],
+   [
+    "Looking back, it gave me a nice balance between studying and spending time in nature, which honestly made the rest of my week feel much less stressful.",
+    "振り返ると、勉強と自然の中で過ごす時間のバランスがちょうどよく取れて、正直、一週間の残りのストレスがずっと軽くなりました。"
+   ]
+  ],
+  "big": false,
+  "narration": "",
+  "pageno": false,
+  "states": [
+   {
+    "k": -1
+   },
+   {
+    "k": 0
+   },
+   {
+    "k": 1
+   },
+   {
+    "k": 2
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 4
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "en": "I was part of my university’s hiking club for about two years, and it’s actually one of the activities I’m most proud of from my college life.",
+    "state": 1
+   },
+   {
+    "en": "We organized trips to nearby mountains almost every month, usually leaving early on Saturday mornings so we could reach the summit before noon.",
+    "state": 2
+   },
+   {
+    "en": "The club had around thirty members, ranging from complete beginners to experienced hikers, so there was always someone willing to help if you were struggling on a steep section.",
+    "state": 3
+   },
+   {
+    "en": "What made it special wasn’t just the exercise, but the chance to get outdoors and meet people from completely different majors that I probably never would have talked to otherwise.",
+    "state": 4
+   },
+   {
+    "en": "Looking back, it gave me a nice balance between studying and spending time in nature, which honestly made the rest of my week feel much less stressful.",
+    "state": 5
+   },
+   {
+    "hold": 1.2,
+    "state": 5
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "layout": "answer",
+  "n": 2,
+  "question": "What made you decide to join that club?",
+  "sentences": [
+   [
+    "I decided to join mainly because I wanted to make friends outside of my major, since most of the people I knew at the time were from the same department and we talked about the same things all day.",
+    "入ろうと決めたのは主に、専攻以外の友達を作りたかったからです。当時の知り合いはほとんど同じ学科で、一日中同じような話ばかりしていました。"
+   ],
+   [
+    "I’d also always enjoyed being outside, even back in high school, but between classes and part-time work, I rarely found the time to actually go hiking on my own.",
+    "高校の頃から外で過ごすのは好きでしたが、授業とアルバイトの合間に、一人で実際に山に行く時間はほとんどありませんでした。"
+   ],
+   [
+    "What really convinced me, though, was that a senior student from my dorm invited me to come along on a trip before I had even officially signed up.",
+    "でも決め手になったのは、正式に入部する前から、寮の先輩が山行に誘ってくれたことです。"
+   ],
+   [
+    "Seeing how relaxed and genuinely happy everyone looked in the photos afterward made the decision easy.",
+    "後で写真を見て、みんながとてもリラックスして本当に楽しそうだったので、迷わず決められました。"
+   ],
+   [
+    "Once I joined, I realized it was exactly the kind of structured excuse I needed to get outside regularly instead of just planning to do it someday.",
+    "入ってみて、「いつかやろう」と思うだけでなく、定期的に外へ出るためにまさに必要なきっかけだったと気づきました。"
+   ]
+  ],
+  "big": false,
+  "narration": "",
+  "pageno": false,
+  "chapter": "模範解答 Q2",
+  "states": [
+   {
+    "k": -1
+   },
+   {
+    "k": 0
+   },
+   {
+    "k": 1
+   },
+   {
+    "k": 2
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 4
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "en": "I decided to join mainly because I wanted to make friends outside of my major, since most of the people I knew at the time were from the same department and we talked about the same things all day.",
+    "state": 1
+   },
+   {
+    "en": "I’d also always enjoyed being outside, even back in high school, but between classes and part-time work, I rarely found the time to actually go hiking on my own.",
+    "state": 2
+   },
+   {
+    "en": "What really convinced me, though, was that a senior student from my dorm invited me to come along on a trip before I had even officially signed up.",
+    "state": 3
+   },
+   {
+    "en": "Seeing how relaxed and genuinely happy everyone looked in the photos afterward made the decision easy.",
+    "state": 4
+   },
+   {
+    "en": "Once I joined, I realized it was exactly the kind of structured excuse I needed to get outside regularly instead of just planning to do it someday.",
+    "state": 5
+   },
+   {
+    "hold": 1.2,
+    "state": 5
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "layout": "answer",
+  "n": 3,
+  "question": "Can you describe a memorable experience you had with that club?",
+  "sentences": [
+   [
+    "One trip I’ll never forget was during my second spring in the club, when our group got caught in sudden rain about halfway up a trail we’d hiked dozens of times before.",
+    "忘れられない山行は、サークル2年目の春、何十回も歩いた登山道の中腹で、突然の雨に降られたときのことです。"
+   ],
+   [
+    "The forecast had promised clear skies, so almost nobody had brought a proper rain jacket, and within minutes everyone was completely soaked.",
+    "予報では晴れだったので、ちゃんとした雨具を持ってきた人はほとんどおらず、数分で全員びしょ濡れになりました。"
+   ],
+   [
+    "We ended up squeezing together under a small wooden shelter for almost an hour, waiting for the worst of it to pass.",
+    "結局、小さな木の避難小屋にみんなで身を寄せ合い、雨がいちばんひどい時間が過ぎるのを1時間近く待ちました。"
+   ],
+   [
+    "What surprised me was that, instead of complaining, everyone started pulling snacks out of their bags and sharing them around, and someone even started telling jokes to keep spirits up.",
+    "驚いたのは、誰も文句を言わずにかばんからお菓子を出して分け合い始め、場を盛り上げようと冗談を言う人までいたことです。"
+   ],
+   [
+    "By the time the rain finally stopped, we were laughing so hard that the detour almost felt like the best part of the whole hike.",
+    "ようやく雨がやむころには大笑いしていて、その足止めが山行全体でいちばんの思い出のように感じられるほどでした。"
+   ],
+   [
+    "Looking back, that single afternoon probably did more to bring the group together than any of our planned activities ever did.",
+    "振り返ると、あの午後のひとときは、計画したどの活動よりもグループの絆を深めてくれたと思います。"
+   ]
+  ],
+  "big": true,
+  "narration": "",
+  "pageno": false,
+  "chapter": "模範解答 Q3",
+  "states": [
+   {
+    "k": -1
+   },
+   {
+    "k": 0
+   },
+   {
+    "k": 1
+   },
+   {
+    "k": 2
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 4
+   },
+   {
+    "k": 5
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "en": "One trip I’ll never forget was during my second spring in the club, when our group got caught in sudden rain about halfway up a trail we’d hiked dozens of times before.",
+    "state": 1
+   },
+   {
+    "en": "The forecast had promised clear skies, so almost nobody had brought a proper rain jacket, and within minutes everyone was completely soaked.",
+    "state": 2
+   },
+   {
+    "en": "We ended up squeezing together under a small wooden shelter for almost an hour, waiting for the worst of it to pass.",
+    "state": 3
+   },
+   {
+    "en": "What surprised me was that, instead of complaining, everyone started pulling snacks out of their bags and sharing them around, and someone even started telling jokes to keep spirits up.",
+    "state": 4
+   },
+   {
+    "en": "By the time the rain finally stopped, we were laughing so hard that the detour almost felt like the best part of the whole hike.",
+    "state": 5
+   },
+   {
+    "en": "Looking back, that single afternoon probably did more to bring the group together than any of our planned activities ever did.",
+    "state": 6
+   },
+   {
+    "hold": 1.2,
+    "state": 6
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "layout": "answer",
+  "n": 4,
+  "question": "What did you learn from being part of that club?",
+  "sentences": [
+   [
+    "Being part of the club taught me, more than anything, how to stay calm when plans don’t go as expected, whether that meant a sudden change in weather or someone getting tired halfway up a climb.",
+    "サークル活動を通して何より学んだのは、急な天気の変化でも、登山の途中で誰かが疲れてしまったときでも、計画どおりにいかないときに落ち着いていることです。"
+   ],
+   [
+    "Before joining, I used to get fairly anxious whenever something didn’t go according to schedule, but watching our more experienced members calmly adjust the route or the pace taught me that flexibility is often more useful than careful planning.",
+    "入る前は予定どおりに進まないとかなり不安になっていましたが、経験豊富なメンバーが落ち着いてルートやペースを調整するのを見て、綿密な計画より柔軟さのほうが役立つことが多いと学びました。"
+   ],
+   [
+    "It also showed me how much teamwork actually matters, even in something as simple as a hiking trip, since even one person moving too fast or too slow could change the mood for the entire group.",
+    "また、登山のような単純なことでも、一人が速すぎたり遅すぎたりするだけでグループ全体の雰囲気が変わるので、チームワークが実際にどれほど大切かもわかりました。"
+   ],
+   [
+    "I think that experience ended up being more valuable than I expected at the time, and I still find myself applying those same habits whenever I work on group projects for my classes now.",
+    "あの経験は当時思っていた以上に価値のあるもので、今でも授業のグループ課題に取り組むたびに、同じ習慣を生かしている自分に気づきます。"
+   ]
+  ],
+  "big": true,
+  "narration": "",
+  "pageno": false,
+  "chapter": "模範解答 Q4",
+  "states": [
+   {
+    "k": -1
+   },
+   {
+    "k": 0
+   },
+   {
+    "k": 1
+   },
+   {
+    "k": 2
+   },
+   {
+    "k": 3
+   }
+  ],
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "en": "Being part of the club taught me, more than anything, how to stay calm when plans don’t go as expected, whether that meant a sudden change in weather or someone getting tired halfway up a climb.",
+    "state": 1
+   },
+   {
+    "en": "Before joining, I used to get fairly anxious whenever something didn’t go according to schedule, but watching our more experienced members calmly adjust the route or the pace taught me that flexibility is often more useful than careful planning.",
+    "state": 2
+   },
+   {
+    "en": "It also showed me how much teamwork actually matters, even in something as simple as a hiking trip, since even one person moving too fast or too slow could change the mood for the entire group.",
+    "state": 3
+   },
+   {
+    "en": "I think that experience ended up being more valuable than I expected at the time, and I still find myself applying those same habits whenever I work on group projects for my classes now.",
+    "state": 4
+   },
+   {
+    "hold": 1.2,
+    "state": 4
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "layout": "outro",
+  "pageno": false,
+  "narration": "英語力ノートでは、こうした実践的な練習を定期的に投稿しています。次の実践編もお楽しみに。チャンネル登録してお待ちください。",
+  "sub": "実践的な練習を定期的に投稿中",
+  "next": "実践編",
+  "chapter": "おわりに",
+  "states": [
+   {
+    "pressed": false
+   },
+   {
+    "pressed": true
+   }
+  ],
+  "timeline": [
+   {
+    "jp": "英語力ノートでは、こうした実践的な練習を定期的に投稿しています。次の実践編もお楽しみに。チャンネル登録してお待ちください。",
+    "state": 0,
+    "reveals": [
+     {
+      "at": "お待ちください",
+      "state": 1
+     }
+    ]
+   }
+  ]
+ }
+]
