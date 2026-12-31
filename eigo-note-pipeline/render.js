@@ -222,15 +222,16 @@ function layout(s, st) {
           <div class="dot" style="font-size:96px;line-height:1;${ph === 'answer' || ph === 'done' ? '' : 'color:var(--sub)'}">0:${pad(left)}</div>
         </div>
         <div style="flex:1;display:flex;align-items:center;gap:70px">
-          <div class="card" style="flex:none;width:560px;height:600px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;${ph === 'listen' ? 'background:#FFFBEA;' : ''}">
+          <div class="card" style="flex:none;width:560px;height:660px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;${ph === 'listen' ? 'background:#FFFBEA;' : ''}">
             ${interviewer(340, ph === 'listen')}
             <div lang="en" style="font-size:36px;font-weight:700">Interviewer</div>
             <div class="yomogi" style="font-size:36px;color:var(--soft);${vis(ph === 'listen')}">質問を聞き取ろう</div>
           </div>
-          <div class="card" style="flex:1;height:600px;padding:56px 64px;display:flex;flex-direction:column;justify-content:center;gap:44px;${ph === 'answer' ? 'background:#FFFBEA;' : ''}">
+          <div class="card" style="flex:1;height:660px;padding:44px 60px;display:flex;flex-direction:column;justify-content:center;gap:30px;${ph === 'answer' ? 'background:#FFFBEA;' : ''}">
             ${recPanel(st.timer, ph === 'answer')}
             <div style="${vis(ph === 'answer' || ph === 'done')}">
-              <div lang="en" style="font-size:44px;font-weight:700;line-height:1.4">${en(s.question)}</div>
+              <div lang="en" style="font-size:42px;font-weight:700;line-height:1.4">${en(s.question)}</div>
+              ${s.questionJa ? `<div style="font-size:32px;color:var(--soft);line-height:1.5;margin-top:14px">${s.questionJa}</div>` : ''}
             </div>
             <div class="yomogi" style="font-size:44px;color:var(--soft)">${ph === 'answer' ? '声に出して答えよう' : ph === 'done' ? 'ここまで！' : '&nbsp;'}</div>
           </div>
@@ -246,9 +247,9 @@ function layout(s, st) {
       const k = st.k === undefined ? -1 : st.k;
       return `<div class="content" style="display:flex;flex-direction:column">
         <div style="display:flex;align-items:baseline;gap:18px">
-          <div class="tag" style="font-size:36px;padding:6px 24px">模範解答</div>
-          <span lang="en" class="shippori" style="font-size:44px">Q${s.n}</span>
-          <span lang="en" style="font-size:34px;font-weight:700;color:var(--soft)">${en(s.question)}</span>
+          <div class="tag" style="flex:none;white-space:nowrap;font-size:36px;padding:6px 24px">模範解答</div>
+          <span lang="en" class="shippori" style="flex:none;font-size:44px">Q${s.n}</span>
+          <span lang="en" style="font-size:32px;font-weight:700;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${en(s.question)}</span>
         </div>
         <div lang="en" style="flex:1;font-size:${s.big ? 32 : 34}px;line-height:1.5;margin-top:30px;color:var(--sub)">
           ${s.sentences.map((x, i) => `<span style="${i === k ? 'color:var(--ink);font-weight:700' : ''}">${en(x[0])}</span>`).join(' ')}

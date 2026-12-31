@@ -129,6 +129,7 @@
   "n": 1,
   "of": 4,
   "question": "Can you tell me about a club or group activity you’ve been part of?",
+  "questionJa": "参加していたサークルやグループ活動について教えていただけますか？",
   "answerSecs": 45,
   "narration": "",
   "chapter": "Q1",
@@ -177,6 +178,7 @@
   "n": 2,
   "of": 4,
   "question": "What made you decide to join that club?",
+  "questionJa": "そのサークルに入ろうと思ったきっかけは何ですか？",
   "answerSecs": 45,
   "narration": "",
   "chapter": "Q2",
@@ -225,6 +227,7 @@
   "n": 3,
   "of": 4,
   "question": "Can you describe a memorable experience you had with that club?",
+  "questionJa": "そのサークルでの印象に残っている経験について話していただけますか？",
   "answerSecs": 45,
   "narration": "",
   "chapter": "Q3",
@@ -273,6 +276,7 @@
   "n": 4,
   "of": 4,
   "question": "What did you learn from being part of that club?",
+  "questionJa": "そのサークル活動を通して何を学びましたか？",
   "answerSecs": 45,
   "narration": "",
   "chapter": "Q4",
@@ -336,23 +340,23 @@
   "sentences": [
    [
     "I was part of my university’s hiking club for about two years, and it’s actually one of the activities I’m most proud of from my college life.",
-    "大学の登山サークルに約2年間所属していて、実は大学生活でいちばん誇りに思っている活動の一つです。"
+    "私は大学の登山サークルに約2年間所属していて、実は大学生活の中で一番誇りに思っている活動の一つです。"
    ],
    [
     "We organized trips to nearby mountains almost every month, usually leaving early on Saturday mornings so we could reach the summit before noon.",
-    "ほぼ毎月近くの山への山行を企画し、たいてい土曜の朝早くに出発して、昼前に山頂に着くようにしていました。"
+    "ほぼ毎月近くの山にトレッキングに行っていて、たいてい土曜日の朝早く出発して、正午前には山頂に着くようにしていました。"
    ],
    [
     "The club had around thirty members, ranging from complete beginners to experienced hikers, so there was always someone willing to help if you were struggling on a steep section.",
-    "サークルには全くの初心者から経験豊富な人まで約30人のメンバーがいたので、急な区間で苦労していると、いつも誰かが手を貸してくれました。"
+    "サークルには完全な初心者から経験豊富な登山者まで約30人のメンバーがいたので、急な区間で苦労していても、いつも誰かが助けてくれる雰囲気がありました。"
    ],
    [
     "What made it special wasn’t just the exercise, but the chance to get outdoors and meet people from completely different majors that I probably never would have talked to otherwise.",
-    "特別だったのは運動そのものだけでなく、外に出て、普段ならおそらく話すこともなかった全く違う専攻の人たちと出会えたことです。"
+    "良かったのは運動そのものだけでなく、普段なら話す機会がなかったであろう、まったく違う専攻の人たちと出会えたことです。"
    ],
    [
     "Looking back, it gave me a nice balance between studying and spending time in nature, which honestly made the rest of my week feel much less stressful.",
-    "振り返ると、勉強と自然の中で過ごす時間のバランスがちょうどよく取れて、正直、一週間の残りのストレスがずっと軽くなりました。"
+    "振り返ってみると、勉強と自然の中で過ごす時間のバランスがちょうどよくて、一週間のストレスがかなり減った気がします。"
    ]
   ],
   "big": false,
@@ -433,23 +437,23 @@
   "sentences": [
    [
     "I decided to join mainly because I wanted to make friends outside of my major, since most of the people I knew at the time were from the same department and we talked about the same things all day.",
-    "入ろうと決めたのは主に、専攻以外の友達を作りたかったからです。当時の知り合いはほとんど同じ学科で、一日中同じような話ばかりしていました。"
+    "入ろうと思った一番の理由は、専攻以外の友達を作りたかったからです。当時知り合いはほとんど同じ学科の人たちで、毎日似たような話ばかりしていました。"
    ],
    [
     "I’d also always enjoyed being outside, even back in high school, but between classes and part-time work, I rarely found the time to actually go hiking on my own.",
-    "高校の頃から外で過ごすのは好きでしたが、授業とアルバイトの合間に、一人で実際に山に行く時間はほとんどありませんでした。"
+    "高校生の頃から外で過ごすのが好きだったのですが、授業とアルバイトの間で、実際に一人で登山に行く時間はほとんどありませんでした。"
    ],
    [
     "What really convinced me, though, was that a senior student from my dorm invited me to come along on a trip before I had even officially signed up.",
-    "でも決め手になったのは、正式に入部する前から、寮の先輩が山行に誘ってくれたことです。"
+    "何より決め手になったのは、正式に入る前に、寮の先輩がトレッキングに誘ってくれたことです。"
    ],
    [
     "Seeing how relaxed and genuinely happy everyone looked in the photos afterward made the decision easy.",
-    "後で写真を見て、みんながとてもリラックスして本当に楽しそうだったので、迷わず決められました。"
+    "後で見せてもらった写真の中で、みんながリラックスして本当に楽しそうにしていたので、入ることに迷いはありませんでした。"
    ],
    [
     "Once I joined, I realized it was exactly the kind of structured excuse I needed to get outside regularly instead of just planning to do it someday.",
-    "入ってみて、「いつかやろう」と思うだけでなく、定期的に外へ出るためにまさに必要なきっかけだったと気づきました。"
+    "入ってみて、「いつかやろう」と先延ばしにしていたことを、実際に定期的に外に出させてくれる、ちょうどいい口実だったと気づきました。"
    ]
   ],
   "big": false,
@@ -530,31 +534,31 @@
   "question": "Can you describe a memorable experience you had with that club?",
   "sentences": [
    [
-    "One trip I’ll never forget was during my second spring in the club, when our group got caught in sudden rain about halfway up a trail we’d hiked dozens of times before.",
-    "忘れられない山行は、サークル2年目の春、何十回も歩いた登山道の中腹で、突然の雨に降られたときのことです。"
+    "One trip I’ll never forget was during my second spring in the club, when our group got caught in sudden rain halfway up a trail.",
+    "絶対に忘れられない登山は、サークル活動2回目の春にあったことなんですが、登山道の途中で突然雨に降られたときのことです。"
    ],
    [
-    "The forecast had promised clear skies, so almost nobody had brought a proper rain jacket, and within minutes everyone was completely soaked.",
-    "予報では晴れだったので、ちゃんとした雨具を持ってきた人はほとんどおらず、数分で全員びしょ濡れになりました。"
+    "Almost nobody had brought a rain jacket, and within minutes everyone was completely soaked.",
+    "ほとんど誰も雨具を持ってきていなかったので、数分で全員びしょ濡れになってしまいました。"
    ],
    [
-    "We ended up squeezing together under a small wooden shelter for almost an hour, waiting for the worst of it to pass.",
-    "結局、小さな木の避難小屋にみんなで身を寄せ合い、雨がいちばんひどい時間が過ぎるのを1時間近く待ちました。"
+    "We ended up squeezing together under a small wooden shelter for almost an hour.",
+    "結局、小さな木の小屋の下にみんなで身を寄せ合って、ほぼ1時間待つことになりました。"
    ],
    [
-    "What surprised me was that, instead of complaining, everyone started pulling snacks out of their bags and sharing them around, and someone even started telling jokes to keep spirits up.",
-    "驚いたのは、誰も文句を言わずにかばんからお菓子を出して分け合い始め、場を盛り上げようと冗談を言う人までいたことです。"
+    "What surprised me was that, instead of complaining, everyone started pulling snacks out of their bags and sharing them, and a few people even started joking around.",
+    "驚いたのは、誰も文句を言わずに、みんなバッグからお菓子を取り出して分け合い始め、冗談を言って盛り上げる人までいたことです。"
    ],
    [
-    "By the time the rain finally stopped, we were laughing so hard that the detour almost felt like the best part of the whole hike.",
-    "ようやく雨がやむころには大笑いしていて、その足止めが山行全体でいちばんの思い出のように感じられるほどでした。"
+    "By the time the rain stopped, we were laughing so hard that the detour felt like the best part of the hike.",
+    "雨がやむ頃には、みんなあまりに笑いすぎて、その寄り道が登山の中で一番楽しかった部分のように感じるほどでした。"
    ],
    [
-    "Looking back, that single afternoon probably did more to bring the group together than any of our planned activities ever did.",
-    "振り返ると、あの午後のひとときは、計画したどの活動よりもグループの絆を深めてくれたと思います。"
+    "Looking back, that single afternoon probably brought the group closer together than any of our planned activities ever did.",
+    "振り返ってみると、あの一日の午後は、どんな計画された活動よりもグループを近づけてくれた気がします。"
    ]
   ],
-  "big": true,
+  "big": false,
   "narration": "",
   "pageno": false,
   "chapter": "模範解答 Q3",
@@ -587,7 +591,7 @@
     "state": 0
    },
    {
-    "en": "One trip I’ll never forget was during my second spring in the club, when our group got caught in sudden rain about halfway up a trail we’d hiked dozens of times before.",
+    "en": "One trip I’ll never forget was during my second spring in the club, when our group got caught in sudden rain halfway up a trail.",
     "state": 1
    },
    {
@@ -595,7 +599,7 @@
     "state": 2
    },
    {
-    "en": "The forecast had promised clear skies, so almost nobody had brought a proper rain jacket, and within minutes everyone was completely soaked.",
+    "en": "Almost nobody had brought a rain jacket, and within minutes everyone was completely soaked.",
     "state": 2
    },
    {
@@ -603,7 +607,7 @@
     "state": 3
    },
    {
-    "en": "We ended up squeezing together under a small wooden shelter for almost an hour, waiting for the worst of it to pass.",
+    "en": "We ended up squeezing together under a small wooden shelter for almost an hour.",
     "state": 3
    },
    {
@@ -611,7 +615,7 @@
     "state": 4
    },
    {
-    "en": "What surprised me was that, instead of complaining, everyone started pulling snacks out of their bags and sharing them around, and someone even started telling jokes to keep spirits up.",
+    "en": "What surprised me was that, instead of complaining, everyone started pulling snacks out of their bags and sharing them, and a few people even started joking around.",
     "state": 4
    },
    {
@@ -619,7 +623,7 @@
     "state": 5
    },
    {
-    "en": "By the time the rain finally stopped, we were laughing so hard that the detour almost felt like the best part of the whole hike.",
+    "en": "By the time the rain stopped, we were laughing so hard that the detour felt like the best part of the hike.",
     "state": 5
    },
    {
@@ -627,7 +631,7 @@
     "state": 6
    },
    {
-    "en": "Looking back, that single afternoon probably did more to bring the group together than any of our planned activities ever did.",
+    "en": "Looking back, that single afternoon probably brought the group closer together than any of our planned activities ever did.",
     "state": 6
    },
    {
@@ -643,23 +647,23 @@
   "question": "What did you learn from being part of that club?",
   "sentences": [
    [
-    "Being part of the club taught me, more than anything, how to stay calm when plans don’t go as expected, whether that meant a sudden change in weather or someone getting tired halfway up a climb.",
-    "サークル活動を通して何より学んだのは、急な天気の変化でも、登山の途中で誰かが疲れてしまったときでも、計画どおりにいかないときに落ち着いていることです。"
+    "Being part of the club taught me, more than anything, how to stay calm when plans don’t go as expected.",
+    "サークル活動を通して、何よりも計画通りにいかないときに冷静でいる方法を学びました。"
    ],
    [
     "Before joining, I used to get fairly anxious whenever something didn’t go according to schedule, but watching our more experienced members calmly adjust the route or the pace taught me that flexibility is often more useful than careful planning.",
-    "入る前は予定どおりに進まないとかなり不安になっていましたが、経験豊富なメンバーが落ち着いてルートやペースを調整するのを見て、綿密な計画より柔軟さのほうが役立つことが多いと学びました。"
+    "入る前は、予定通りにいかないとかなり不安になるタイプだったのですが、経験豊富なメンバーがルートやペースを落ち着いて調整する様子を見て、綿密な計画よりも柔軟さの方が役に立つことが多いと学びました。"
    ],
    [
-    "It also showed me how much teamwork actually matters, even in something as simple as a hiking trip, since even one person moving too fast or too slow could change the mood for the entire group.",
-    "また、登山のような単純なことでも、一人が速すぎたり遅すぎたりするだけでグループ全体の雰囲気が変わるので、チームワークが実際にどれほど大切かもわかりました。"
+    "It also showed me how much teamwork actually matters, even in something as simple as a hiking trip, since one person moving too fast or too slow could change the mood for the whole group.",
+    "また、登山のように単純に見える活動でも、チームワークがどれほど重要かも分かりました。一人でも速すぎたり遅すぎたりすると、グループ全体の雰囲気が変わってしまうからです。"
    ],
    [
-    "I think that experience ended up being more valuable than I expected at the time, and I still find myself applying those same habits whenever I work on group projects for my classes now.",
-    "あの経験は当時思っていた以上に価値のあるもので、今でも授業のグループ課題に取り組むたびに、同じ習慣を生かしている自分に気づきます。"
+    "That experience turned out to be more valuable than I expected, and I still find myself applying those same habits whenever I work on group projects for my classes now.",
+    "その経験は、当時思っていた以上に価値のあるものだったと思いますし、今でも授業のグループ課題に取り組むときに、同じ習慣を活かしている自分に気づきます。"
    ]
   ],
-  "big": true,
+  "big": false,
   "narration": "",
   "pageno": false,
   "chapter": "模範解答 Q4",
@@ -686,7 +690,7 @@
     "state": 0
    },
    {
-    "en": "Being part of the club taught me, more than anything, how to stay calm when plans don’t go as expected, whether that meant a sudden change in weather or someone getting tired halfway up a climb.",
+    "en": "Being part of the club taught me, more than anything, how to stay calm when plans don’t go as expected.",
     "state": 1
    },
    {
@@ -702,7 +706,7 @@
     "state": 3
    },
    {
-    "en": "It also showed me how much teamwork actually matters, even in something as simple as a hiking trip, since even one person moving too fast or too slow could change the mood for the entire group.",
+    "en": "It also showed me how much teamwork actually matters, even in something as simple as a hiking trip, since one person moving too fast or too slow could change the mood for the whole group.",
     "state": 3
    },
    {
@@ -710,7 +714,7 @@
     "state": 4
    },
    {
-    "en": "I think that experience ended up being more valuable than I expected at the time, and I still find myself applying those same habits whenever I work on group projects for my classes now.",
+    "en": "That experience turned out to be more valuable than I expected, and I still find myself applying those same habits whenever I work on group projects for my classes now.",
     "state": 4
    },
    {

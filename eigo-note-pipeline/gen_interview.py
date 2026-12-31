@@ -39,7 +39,7 @@ def build(spec):
     ]
     for i, q in enumerate(qs):
         scenes.append({"id": len(scenes) + 1, "layout": "interview", "fastCut": True, "n": i + 1, "of": len(qs),
-                       "question": q["en"], "answerSecs": spec["answerSecs"], "narration": "",
+                       "question": q["en"], "questionJa": q["ja"], "answerSecs": spec["answerSecs"], "narration": "",
                        "chapter": f"Q{i + 1}",
                        "states": [{"phase": p} for p in ("ready", "listen", "answer", "done")],
                        "timeline": [{"hold": 0.6, "state": 0}, {"hold": 0.3, "state": 1}, {"en": q["en"], "state": 1},
