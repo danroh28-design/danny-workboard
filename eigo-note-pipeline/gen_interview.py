@@ -12,6 +12,7 @@ import json
 import os
 import sys
 
+GAP = 0.3  # pause between model-answer sentences
 OUTRO = "英語力ノートでは、こうした実践的な練習を定期的に投稿しています。次の実践編もお楽しみに。チャンネル登録してお待ちください。"
 
 
@@ -48,7 +49,10 @@ def build(spec):
                    "timeline": [{"hold": 1.6, "state": 0}]})
     for i, q in enumerate(qs):
         words = sum(len(e.split()) for e, _ in q["answer"])
-        tl = [{"hold": 0.6, "state": 0}] + [{"en": e, "state": k + 1} for k, (e, _) in enumerate(q["answer"])]
+        # Sentence by sentence (so the spoken one can be bold), with a short breath between sentences.
+        tl = [{"hold": 0.6, "state": 0}]
+        for k, (e, _) in enumerate(q["answer"]):
+            tl += ([{"hold": GAP, "state": k + 1}] if k else []) + [{"en": e, "state": k + 1}]
         tl.append({"hold": 1.2, "state": len(q["answer"])})
         scenes.append({"id": len(scenes) + 1, "layout": "answer", "n": i + 1, "question": q["en"],
                        "sentences": q["answer"], "big": words > 140, "narration": "", "pageno": False,

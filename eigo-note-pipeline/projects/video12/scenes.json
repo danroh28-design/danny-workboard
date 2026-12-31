@@ -388,16 +388,32 @@
     "state": 1
    },
    {
+    "hold": 0.3,
+    "state": 2
+   },
+   {
     "en": "We organized trips to nearby mountains almost every month, usually leaving early on Saturday mornings so we could reach the summit before noon.",
     "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
    },
    {
     "en": "The club had around thirty members, ranging from complete beginners to experienced hikers, so there was always someone willing to help if you were struggling on a steep section.",
     "state": 3
    },
    {
+    "hold": 0.3,
+    "state": 4
+   },
+   {
     "en": "What made it special wasn’t just the exercise, but the chance to get outdoors and meet people from completely different majors that I probably never would have talked to otherwise.",
     "state": 4
+   },
+   {
+    "hold": 0.3,
+    "state": 5
    },
    {
     "en": "Looking back, it gave me a nice balance between studying and spending time in nature, which honestly made the rest of my week feel much less stressful.",
@@ -470,16 +486,32 @@
     "state": 1
    },
    {
+    "hold": 0.3,
+    "state": 2
+   },
+   {
     "en": "I’d also always enjoyed being outside, even back in high school, but between classes and part-time work, I rarely found the time to actually go hiking on my own.",
     "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
    },
    {
     "en": "What really convinced me, though, was that a senior student from my dorm invited me to come along on a trip before I had even officially signed up.",
     "state": 3
    },
    {
+    "hold": 0.3,
+    "state": 4
+   },
+   {
     "en": "Seeing how relaxed and genuinely happy everyone looked in the photos afterward made the decision easy.",
     "state": 4
+   },
+   {
+    "hold": 0.3,
+    "state": 5
    },
    {
     "en": "Once I joined, I realized it was exactly the kind of structured excuse I needed to get outside regularly instead of just planning to do it someday.",
@@ -559,20 +591,40 @@
     "state": 1
    },
    {
+    "hold": 0.3,
+    "state": 2
+   },
+   {
     "en": "The forecast had promised clear skies, so almost nobody had brought a proper rain jacket, and within minutes everyone was completely soaked.",
     "state": 2
+   },
+   {
+    "hold": 0.3,
+    "state": 3
    },
    {
     "en": "We ended up squeezing together under a small wooden shelter for almost an hour, waiting for the worst of it to pass.",
     "state": 3
    },
    {
+    "hold": 0.3,
+    "state": 4
+   },
+   {
     "en": "What surprised me was that, instead of complaining, everyone started pulling snacks out of their bags and sharing them around, and someone even started telling jokes to keep spirits up.",
     "state": 4
    },
    {
+    "hold": 0.3,
+    "state": 5
+   },
+   {
     "en": "By the time the rain finally stopped, we were laughing so hard that the detour almost felt like the best part of the whole hike.",
     "state": 5
+   },
+   {
+    "hold": 0.3,
+    "state": 6
    },
    {
     "en": "Looking back, that single afternoon probably did more to bring the group together than any of our planned activities ever did.",
@@ -638,12 +690,24 @@
     "state": 1
    },
    {
+    "hold": 0.3,
+    "state": 2
+   },
+   {
     "en": "Before joining, I used to get fairly anxious whenever something didn’t go according to schedule, but watching our more experienced members calmly adjust the route or the pace taught me that flexibility is often more useful than careful planning.",
     "state": 2
    },
    {
+    "hold": 0.3,
+    "state": 3
+   },
+   {
     "en": "It also showed me how much teamwork actually matters, even in something as simple as a hiking trip, since even one person moving too fast or too slow could change the mood for the entire group.",
     "state": 3
+   },
+   {
+    "hold": 0.3,
+    "state": 4
    },
    {
     "en": "I think that experience ended up being more valuable than I expected at the time, and I still find myself applying those same habits whenever I work on group projects for my classes now.",
