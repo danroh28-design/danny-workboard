@@ -11,8 +11,8 @@ import json
 import os
 import sys
 
-SILENCE = 4.5   # hold after the English line; with TTS tail 0.4 s and clip padding 0.5 + 0.3 s the gap before the
-                # next line is the script's 5.7 s, and an item runs TTS + 5.7 s
+GAP = 5.7       # default silence between the end of one English line and the next (spec "gap" overrides)
+PAD = 1.2       # TTS tail 0.4 s + clip padding 0.5 + 0.3 s already inside that gap
 CARD = 0.6      # category card hold (+0.8 s padding)
 ITEM_FADE = 0.2  # items fade through the paper colour, not black
 
@@ -20,7 +20,7 @@ ITEM_FADE = 0.2  # items fade through the paper colour, not black
 def build(spec):
     plain = lambda s: s.replace("**", "")
     scenes = [{"id": 1, "layout": "shadowTitle", "pageno": False, "narration": spec["titleNarr"], "chapter": "はじめに・1周目（和訳つき）",
-               "kicker": "TOEFL iBT Speaking", "title": "表現シャドーイング", "sub": "スピーキングですぐ使える表現32",
+               "kicker": "TOEFL iBT Speaking", "title": spec.get("title", "表現シャドーイング"), "sub": "スピーキングですぐ使える表現32",
                "timeline": [{"hold": 0.6, "state": 0}, {"jp": spec["titleNarr"], "state": 0}, {"hold": 0.6, "state": 0}]}]
     total = sum(len(c["items"]) for c in spec["categories"])
     for loop in range(1, spec["loops"] + 1):
@@ -39,7 +39,7 @@ def build(spec):
                                "cat": cat["ja"], "n": n, "total": total, "text": en,
                                "ja": ja if loop == 1 else "", "pageno": False, "fade": ITEM_FADE, "fadeColor": "FBF6EC",
                                "narration": "", "states": [{"phase": "listen"}, {"phase": "shadow"}],
-                               "timeline": [{"en": plain(en), "state": 0}, {"hold": SILENCE, "state": 1}]})
+                               "timeline": [{"en": plain(en), "state": 0}, {"hold": round(spec.get("gap", GAP) - PAD, 2), "state": 1}]})
     scenes.append({"id": len(scenes) + 1, "layout": "outro", "pageno": False, "narration": spec["outroNarr"], "chapter": "おわりに",
                    "sub": "表現トレーニングを定期的に投稿中", "next": None,
                    "states": [{"pressed": False}, {"pressed": True}],

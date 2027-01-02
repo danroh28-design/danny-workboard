@@ -57,6 +57,8 @@ const ICONS = {
   ear: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M40 52a26 26 0 1 1 46 16c-8 9-14 13-14 24a14 14 0 0 1-26 6"/><path d="M54 54a10 10 0 1 1 18 6"/><path d="M18 40c-5 10-5 22 0 32" opacity=".5"/><path d="M8 32c-8 16-8 32 0 48" opacity=".3"/></svg>`,
   interview: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="14"/><path d="M14 92c2-18 12-28 26-28s24 10 26 28"/><path d="M70 22h36v26H86l-10 10V48h-6z"/></svg>`,
   score: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="14" width="76" height="92" rx="10"/><path d="M40 44l8 8 16-18M40 76h40M40 90h26"/></svg>`,
+  headphones: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 74V62a40 40 0 0 1 80 0v12"/><rect x="14" y="70" width="20" height="34" rx="8"/><rect x="86" y="70" width="20" height="34" rx="8"/></svg>`,
+  bed: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 30v70M12 78h96v22M108 78V66a14 14 0 0 0-14-14H52v26"/><circle cx="32" cy="62" r="10"/><path d="M78 20h14l-14 16h14"/></svg>`,
   mic: `<svg viewBox="0 0 120 120" fill="none" stroke="#2B2320" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="44" y="12" width="32" height="58" rx="16"/><path d="M28 56a32 32 0 0 0 64 0M60 88v18M44 106h32"/></svg>`,
 };
 
@@ -259,6 +261,26 @@ function layout(s, st) {
         </div>
       </div>`;
     }
+    case 'listenIntro':
+      return `<div class="content" style="display:flex;align-items:center;gap:70px">
+        <div class="card" style="flex:none;width:560px;height:520px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:54px;
+          background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 62px,var(--rule) 62px,var(--rule) 64px)">
+          <div class="yomogi" style="font-size:44px;white-space:nowrap;transform:rotate(-3deg)">${s.hand}</div>
+          <div style="display:flex;gap:70px"><div style="width:130px;height:130px">${ICONS.headphones}</div><div style="width:130px;height:130px">${ICONS.bed}</div></div>
+        </div>
+        <div>
+          <div class="yomogi" style="font-size:54px;color:var(--soft)">${s.sub}</div>
+          <div class="shippori" style="font-size:96px;line-height:1.25;margin-top:20px;white-space:nowrap"><span class="hl">${s.title}</span></div>
+        </div>
+      </div>`;
+    case 'vocab':
+      return `<div class="content" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+        <div class="dot" style="font-size:40px;color:var(--sub)">No.${pad(s.n)} / ${s.total}</div>
+        <div lang="en" style="font-size:150px;font-weight:700;line-height:1.15;margin-top:30px">${en(s.word)}</div>
+        <div style="font-size:64px;font-weight:700;margin-top:30px"><span class="frame" style="font-weight:700">${s.ja}</span></div>
+        <div style="width:260px;border-top:4px dashed var(--rule);margin:60px 0 50px"></div>
+        <div lang="en" style="font-size:48px;line-height:1.5;max-width:1300px;color:var(--soft)">${en(s.ex)}</div>
+      </div>`;
     case 'chips':
       return `<div class="content" style="display:flex;flex-direction:column;justify-content:center">
         <div class="shippori" style="font-size:84px"><span class="hl">${s.head}</span></div>
@@ -289,7 +311,7 @@ function layout(s, st) {
       return `<div class="content" style="display:flex;align-items:center;justify-content:space-between">
         <div>
           <div class="shippori" style="font-size:54px;color:var(--sub)">${s.kicker}</div>
-          <div class="shippori" style="font-size:128px;line-height:1.2;margin-top:16px;white-space:nowrap"><span class="hl">${s.title}</span></div>
+          <div class="shippori" style="font-size:${s.title.length > 9 ? 112 : 128}px;line-height:1.2;margin-top:16px;white-space:nowrap"><span class="hl">${s.title}</span></div>
           <div class="yomogi" style="font-size:58px;color:var(--soft);margin-top:40px">${s.sub}</div>
         </div>
         <div style="flex:none;margin-right:40px">${LOGO(260)}</div>

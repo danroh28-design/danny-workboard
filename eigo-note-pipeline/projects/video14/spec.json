@@ -1,0 +1,196 @@
+{
+ "name": "video14",
+ "loops": 5,
+ "blackSecs": 3,
+ "introNarr": "この動画は、TOEFLの学術単語30(第2弾)を、聞き流し用に作りました。勉強しながら、寝る前に、作業中に、軽く流してください。意味の解説はしません。語と例文をそのまま流します。",
+ "outroNarr": "お疲れ様でした。毎日少しずつ聞くことで、語彙は自然に身につきます。英語力ノートでは、こちらのような聞き流し用動画を定期的に投稿しています。",
+ "title": "TOEFL必須単語30②",
+ "words": [
+  {
+   "word": "discrepancy",
+   "ja": "食い違い",
+   "def": "a difference between things that should be the same",
+   "ex": "There was a discrepancy between the two sets of data."
+  },
+  {
+   "word": "premise",
+   "ja": "前提",
+   "def": "a statement assumed to be true as a basis for reasoning",
+   "ex": "The argument is based on a premise that may not hold."
+  },
+  {
+   "word": "disparity",
+   "ja": "格差",
+   "def": "a great difference between two things",
+   "ex": "There is a wide disparity in income between regions."
+  },
+  {
+   "word": "prerequisite",
+   "ja": "前提条件",
+   "def": "something required before something else can happen",
+   "ex": "Completing this course is a prerequisite for the advanced class."
+  },
+  {
+   "word": "deplete",
+   "ja": "枯渇させる",
+   "def": "to use up a resource until little remains",
+   "ex": "Overfishing has depleted many coastal fish populations."
+  },
+  {
+   "word": "elicit",
+   "ja": "引き出す",
+   "def": "to draw out a response or reaction",
+   "ex": "The survey was designed to elicit honest opinions."
+  },
+  {
+   "word": "fluctuate",
+   "ja": "変動する",
+   "def": "to change repeatedly and irregularly",
+   "ex": "Prices fluctuate depending on supply and demand."
+  },
+  {
+   "word": "hinder",
+   "ja": "妨げる",
+   "def": "to create difficulty for someone or something",
+   "ex": "Heavy rain hindered the construction progress."
+  },
+  {
+   "word": "incorporate",
+   "ja": "組み込む",
+   "def": "to include something as part of a whole",
+   "ex": "The new policy incorporates feedback from students."
+  },
+  {
+   "word": "infer",
+   "ja": "推測する",
+   "def": "to reach a conclusion based on evidence",
+   "ex": "From the data, we can infer a clear pattern."
+  },
+  {
+   "word": "justify",
+   "ja": "正当化する",
+   "def": "to show that something is reasonable",
+   "ex": "It is hard to justify the high cost of the project."
+  },
+  {
+   "word": "manipulate",
+   "ja": "操作する",
+   "def": "to control or influence skillfully, sometimes unfairly",
+   "ex": "The data was manipulated to support the conclusion."
+  },
+  {
+   "word": "perceive",
+   "ja": "知覚する",
+   "def": "to become aware of something through the senses",
+   "ex": "Students often perceive group work differently than teachers do."
+  },
+  {
+   "word": "precede",
+   "ja": "先行する",
+   "def": "to come before something in time",
+   "ex": "A brief introduction precedes the main lecture."
+  },
+  {
+   "word": "refute",
+   "ja": "反証する",
+   "def": "to prove that a claim is wrong",
+   "ex": "The new evidence refutes the earlier theory."
+  },
+  {
+   "word": "reinforce",
+   "ja": "強化する",
+   "def": "to make something stronger",
+   "ex": "The findings reinforce the original hypothesis."
+  },
+  {
+   "word": "scrutinize",
+   "ja": "精査する",
+   "def": "to examine something very carefully",
+   "ex": "Researchers scrutinized the results before publishing."
+  },
+  {
+   "word": "analogous",
+   "ja": "類似した",
+   "def": "similar in a way that allows comparison",
+   "ex": "The process is analogous to how the human brain stores memory."
+  },
+  {
+   "word": "intrinsic",
+   "ja": "本質的な",
+   "def": "belonging naturally to something",
+   "ex": "Curiosity is intrinsic to the learning process."
+  },
+  {
+   "word": "negligible",
+   "ja": "無視できるほどの",
+   "def": "too small to be significant",
+   "ex": "The difference between the two results was negligible."
+  },
+  {
+   "word": "profound",
+   "ja": "深遠な",
+   "def": "very great or intense",
+   "ex": "The discovery had a profound impact on the field."
+  },
+  {
+   "word": "rational",
+   "ja": "合理的な",
+   "def": "based on reason rather than emotion",
+   "ex": "She made a rational decision based on the evidence."
+  },
+  {
+   "word": "simultaneous",
+   "ja": "同時の",
+   "def": "happening at the same time",
+   "ex": "The two events were simultaneous, which caused confusion."
+  },
+  {
+   "word": "skeptical",
+   "ja": "懐疑的な",
+   "def": "having doubts about something",
+   "ex": "Many scientists remained skeptical of the early results."
+  },
+  {
+   "word": "spontaneous",
+   "ja": "自発的な",
+   "def": "happening naturally without planning",
+   "ex": "The discussion became spontaneous once students felt comfortable."
+  },
+  {
+   "word": "subtle",
+   "ja": "微妙な",
+   "def": "not obvious, delicate",
+   "ex": "There is a subtle difference between the two terms."
+  },
+  {
+   "word": "tangible",
+   "ja": "具体的な",
+   "def": "able to be touched or clearly real",
+   "ex": "The project produced tangible improvements in efficiency."
+  },
+  {
+   "word": "underlying",
+   "ja": "根底にある",
+   "def": "forming the basis of something",
+   "ex": "The underlying cause of the problem was never addressed."
+  },
+  {
+   "word": "versatile",
+   "ja": "汎用性のある",
+   "def": "able to adapt to many different functions",
+   "ex": "A versatile skill set helps students in many careers."
+  },
+  {
+   "word": "viable",
+   "ja": "実現可能な",
+   "def": "capable of working successfully",
+   "ex": "The committee concluded that the plan was economically viable."
+  }
+ ],
+ "thumb": {
+  "tag": "LISTENING<span style=\"color:#6E675C\">／</span>聞き流し",
+  "h1": "<span class=\"hlt\">TOEFL必須単語30②</span>",
+  "sub": "作業用・睡眠用｜聞き流し43分",
+  "aside": "ながら聞きでOK！"
+ }
+}

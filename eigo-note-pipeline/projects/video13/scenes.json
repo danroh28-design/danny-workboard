@@ -1,0 +1,3681 @@
+[
+ {
+  "id": 1,
+  "layout": "shadowTitle",
+  "pageno": false,
+  "narration": "それでは、スピーキングですぐ使える表現を聞いていきましょう。英語が流れたら、すぐに声に出して繰り返してみましょう。",
+  "chapter": "はじめに・1周目（和訳つき）",
+  "kicker": "TOEFL iBT Speaking",
+  "title": "表現シャドーイング②",
+  "sub": "スピーキングですぐ使える表現32",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   },
+   {
+    "jp": "それでは、スピーキングですぐ使える表現を聞いていきましょう。英語が流れたら、すぐに声に出して繰り返してみましょう。",
+    "state": 0
+   },
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "強調する",
+  "catNo": 1,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 1,
+  "total": 32,
+  "text": "**What’s especially important here is that** even small changes can have a big impact over time.",
+  "ja": "ここで特に重要なのは、小さな変化でも時間とともに大きな影響を与えることがあるという点です。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What’s especially important here is that even small changes can have a big impact over time.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 2,
+  "total": 32,
+  "text": "**The most striking part of this is** how quickly attitudes can shift once people see real results.",
+  "ja": "この話で最も印象的なのは、実際の結果を見ると人々の態度がどれほど早く変わるかということです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The most striking part of this is how quickly attitudes can shift once people see real results.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 3,
+  "total": 32,
+  "text": "**It’s worth emphasizing that** communication skills matter just as much as technical knowledge in most careers.",
+  "ja": "強調しておきたいのは、ほとんどの職業でコミュニケーション能力が専門知識と同じくらい重要だということです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "It’s worth emphasizing that communication skills matter just as much as technical knowledge in most careers.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 4,
+  "total": 32,
+  "text": "**Above all,** staying consistent is more important than being perfect from the very beginning.",
+  "ja": "何よりも、最初から完璧であることより、継続することの方が重要です。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Above all, staying consistent is more important than being perfect from the very beginning.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "要約する",
+  "catNo": 2,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 5,
+  "total": 32,
+  "text": "**In short,** the benefits of remote work outweigh the drawbacks for most employees.",
+  "ja": "要するに、ほとんどの従業員にとってリモートワークの利点は欠点を上回ります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In short, the benefits of remote work outweigh the drawbacks for most employees.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 6,
+  "total": 32,
+  "text": "**Put simply,** students who manage their time well tend to perform better overall.",
+  "ja": "簡単に言えば、時間管理が上手な学生は全体的に成績が良い傾向があります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Put simply, students who manage their time well tend to perform better overall.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 7,
+  "total": 32,
+  "text": "**The main takeaway here is that** small daily habits add up to major long-term results.",
+  "ja": "ここで最も重要なのは、毎日の小さな習慣が積み重なって大きな長期的成果につながるということです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The main takeaway here is that small daily habits add up to major long-term results.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 8,
+  "total": 32,
+  "text": "**Essentially,** this policy gives people more flexibility without adding extra cost.",
+  "ja": "本質的に、この政策は追加コストをかけずに人々により多くの柔軟性を与えます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Essentially, this policy gives people more flexibility without adding extra cost.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "仮定する",
+  "catNo": 3,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 9,
+  "total": 32,
+  "text": "**Suppose that** every student had access to the same resources; outcomes would likely look very different.",
+  "ja": "すべての学生が同じ資源を利用できると仮定すると、結果はおそらく大きく異なるでしょう。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Suppose that every student had access to the same resources; outcomes would likely look very different.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 10,
+  "total": 32,
+  "text": "**If that were the case,** fewer people would feel pressured to choose a major so early.",
+  "ja": "もしそうだとしたら、早い段階で専攻を選ぶプレッシャーを感じる人は少なくなるでしょう。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "If that were the case, fewer people would feel pressured to choose a major so early.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 11,
+  "total": 32,
+  "text": "**Assuming this trend continues,** more companies will probably offer flexible working hours within a few years.",
+  "ja": "この傾向が続くと仮定すると、数年以内により多くの企業が柔軟な勤務時間を導入するでしょう。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Assuming this trend continues, more companies will probably offer flexible working hours within a few years.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 12,
+  "total": 32,
+  "text": "**Let’s imagine that** public transportation were completely free; city traffic would probably decrease significantly.",
+  "ja": "公共交通機関が完全に無料だと想像してみましょう。都市の交通渋滞はおそらく大幅に減るでしょう。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Let’s imagine that public transportation were completely free; city traffic would probably decrease significantly.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "経験を語る",
+  "catNo": 4,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 13,
+  "total": 32,
+  "text": "**From my own experience,** working part-time actually helped me manage my schedule better.",
+  "ja": "私自身の経験から言うと、アルバイトをすることでむしろスケジュール管理が上手になりました。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "From my own experience, working part-time actually helped me manage my schedule better.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 14,
+  "total": 32,
+  "text": "**Speaking from personal experience,** group projects taught me more about communication than any lecture did.",
+  "ja": "個人的な経験から言うと、グループプロジェクトはどの講義よりもコミュニケーションについて多くを教えてくれました。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Speaking from personal experience, group projects taught me more about communication than any lecture did.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 15,
+  "total": 32,
+  "text": "**When I was in a similar situation,** asking for help earlier would have saved me a lot of stress.",
+  "ja": "私が似たような状況にあったとき、もっと早く助けを求めていればかなりのストレスを減らせたはずです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "When I was in a similar situation, asking for help earlier would have saved me a lot of stress.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 16,
+  "total": 32,
+  "text": "**Based on what I’ve seen,** students who ask questions in class tend to remember the material longer.",
+  "ja": "私が見てきた限りでは、授業中に質問をする学生の方が内容を長く覚えている傾向があります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Based on what I’ve seen, students who ask questions in class tend to remember the material longer.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "catNo": 5,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 17,
+  "total": 32,
+  "text": "**More often than not,** people underestimate how long a simple task will actually take.",
+  "ja": "たいていの場合、人は簡単な作業に実際どれくらい時間がかかるかを過小評価します。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "More often than not, people underestimate how long a simple task will actually take.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 18,
+  "total": 32,
+  "text": "**As a general rule,** shorter meetings tend to be more productive than longer ones.",
+  "ja": "一般的に、短い会議の方が長い会議よりも生産性が高い傾向があります。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "As a general rule, shorter meetings tend to be more productive than longer ones.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 19,
+  "total": 32,
+  "text": "**It’s usually the case that** the first solution isn’t always the best one.",
+  "ja": "たいてい、最初に思いついた解決策が必ずしも最善とは限りません。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "It’s usually the case that the first solution isn’t always the best one.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 20,
+  "total": 32,
+  "text": "**Time and again,** small teams have outperformed larger ones on creative projects.",
+  "ja": "何度も繰り返し、小さなチームの方が創造的なプロジェクトで大きなチームより良い成果を出してきました。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Time and again, small teams have outperformed larger ones on creative projects.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "catNo": 6,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 21,
+  "total": 32,
+  "text": "**I would much rather** work on a small team than manage a large group of people.",
+  "ja": "大人数のグループを管理するより、小さなチームで働く方がずっと良いです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I would much rather work on a small team than manage a large group of people.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 22,
+  "total": 32,
+  "text": "**Given the choice, I’d prefer to** study early in the morning rather than late at night.",
+  "ja": "選べるなら、夜遅くよりも朝早くに勉強する方を選びます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Given the choice, I’d prefer to study early in the morning rather than late at night.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 23,
+  "total": 32,
+  "text": "**If I had to choose, I’d go with** the option that offers more long-term stability.",
+  "ja": "選ばなければならないなら、より長期的な安定性がある選択肢を選びます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "If I had to choose, I’d go with the option that offers more long-term stability.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 24,
+  "total": 32,
+  "text": "**What I like most about this approach is** how much room it leaves for creativity.",
+  "ja": "この方法で一番気に入っているのは、創造性を発揮する余地が大きいという点です。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What I like most about this approach is how much room it leaves for creativity.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "catNo": 7,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 25,
+  "total": 32,
+  "text": "**One issue with this is that** not everyone has equal access to the technology involved.",
+  "ja": "この点での問題の一つは、関連する技術に誰もが平等にアクセスできるわけではないということです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One issue with this is that not everyone has equal access to the technology involved.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 26,
+  "total": 32,
+  "text": "**A common criticism is that** standardized tests don’t measure creativity or practical skills.",
+  "ja": "よくある批判は、標準テストは創造性や実践的なスキルを測れないというものです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A common criticism is that standardized tests don’t measure creativity or practical skills.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 27,
+  "total": 32,
+  "text": "**The problem with this approach is that** it can feel overwhelming for beginners.",
+  "ja": "この方法の問題点は、初心者にとって圧倒されるように感じられることです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The problem with this approach is that it can feel overwhelming for beginners.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 28,
+  "total": 32,
+  "text": "**This raises the question of whether** convenience is worth the extra cost involved.",
+  "ja": "これは、その利便性が追加コストに見合うのかという疑問を投げかけます。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This raises the question of whether convenience is worth the extra cost involved.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "layout": "category",
+  "loop": 1,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "catNo": 8,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 29,
+  "total": 32,
+  "text": "**One way to address this would be to** offer more flexible deadlines for students.",
+  "ja": "これに対処する一つの方法は、学生により柔軟な締め切りを提供することでしょう。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One way to address this would be to offer more flexible deadlines for students.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 30,
+  "total": 32,
+  "text": "**A possible solution is to** provide additional training before the new system is introduced.",
+  "ja": "考えられる解決策は、新しいシステムを導入する前に追加のトレーニングを提供することです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A possible solution is to provide additional training before the new system is introduced.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 31,
+  "total": 32,
+  "text": "**This could be solved by** setting clearer expectations from the very beginning.",
+  "ja": "これは、最初からより明確な期待値を設定することで解決できるでしょう。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This could be solved by setting clearer expectations from the very beginning.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "layout": "expr",
+  "loop": 1,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 32,
+  "total": 32,
+  "text": "**What might help here is** breaking the project into smaller, more manageable steps.",
+  "ja": "ここで役立つかもしれないのは、プロジェクトをより小さく管理しやすい段階に分けることです。",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What might help here is breaking the project into smaller, more manageable steps.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "強調する",
+  "catNo": 1,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ],
+  "chapter": "2周目"
+ },
+ {
+  "id": 43,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 1,
+  "total": 32,
+  "text": "**What’s especially important here is that** even small changes can have a big impact over time.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What’s especially important here is that even small changes can have a big impact over time.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 2,
+  "total": 32,
+  "text": "**The most striking part of this is** how quickly attitudes can shift once people see real results.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The most striking part of this is how quickly attitudes can shift once people see real results.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 3,
+  "total": 32,
+  "text": "**It’s worth emphasizing that** communication skills matter just as much as technical knowledge in most careers.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "It’s worth emphasizing that communication skills matter just as much as technical knowledge in most careers.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 4,
+  "total": 32,
+  "text": "**Above all,** staying consistent is more important than being perfect from the very beginning.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Above all, staying consistent is more important than being perfect from the very beginning.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "要約する",
+  "catNo": 2,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 5,
+  "total": 32,
+  "text": "**In short,** the benefits of remote work outweigh the drawbacks for most employees.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In short, the benefits of remote work outweigh the drawbacks for most employees.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 6,
+  "total": 32,
+  "text": "**Put simply,** students who manage their time well tend to perform better overall.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Put simply, students who manage their time well tend to perform better overall.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 7,
+  "total": 32,
+  "text": "**The main takeaway here is that** small daily habits add up to major long-term results.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The main takeaway here is that small daily habits add up to major long-term results.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 8,
+  "total": 32,
+  "text": "**Essentially,** this policy gives people more flexibility without adding extra cost.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Essentially, this policy gives people more flexibility without adding extra cost.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "仮定する",
+  "catNo": 3,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 9,
+  "total": 32,
+  "text": "**Suppose that** every student had access to the same resources; outcomes would likely look very different.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Suppose that every student had access to the same resources; outcomes would likely look very different.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 10,
+  "total": 32,
+  "text": "**If that were the case,** fewer people would feel pressured to choose a major so early.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "If that were the case, fewer people would feel pressured to choose a major so early.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 11,
+  "total": 32,
+  "text": "**Assuming this trend continues,** more companies will probably offer flexible working hours within a few years.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Assuming this trend continues, more companies will probably offer flexible working hours within a few years.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 12,
+  "total": 32,
+  "text": "**Let’s imagine that** public transportation were completely free; city traffic would probably decrease significantly.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Let’s imagine that public transportation were completely free; city traffic would probably decrease significantly.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "経験を語る",
+  "catNo": 4,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 13,
+  "total": 32,
+  "text": "**From my own experience,** working part-time actually helped me manage my schedule better.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "From my own experience, working part-time actually helped me manage my schedule better.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 14,
+  "total": 32,
+  "text": "**Speaking from personal experience,** group projects taught me more about communication than any lecture did.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Speaking from personal experience, group projects taught me more about communication than any lecture did.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 15,
+  "total": 32,
+  "text": "**When I was in a similar situation,** asking for help earlier would have saved me a lot of stress.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "When I was in a similar situation, asking for help earlier would have saved me a lot of stress.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 16,
+  "total": 32,
+  "text": "**Based on what I’ve seen,** students who ask questions in class tend to remember the material longer.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Based on what I’ve seen, students who ask questions in class tend to remember the material longer.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "catNo": 5,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 17,
+  "total": 32,
+  "text": "**More often than not,** people underestimate how long a simple task will actually take.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "More often than not, people underestimate how long a simple task will actually take.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 18,
+  "total": 32,
+  "text": "**As a general rule,** shorter meetings tend to be more productive than longer ones.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "As a general rule, shorter meetings tend to be more productive than longer ones.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 19,
+  "total": 32,
+  "text": "**It’s usually the case that** the first solution isn’t always the best one.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "It’s usually the case that the first solution isn’t always the best one.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 20,
+  "total": 32,
+  "text": "**Time and again,** small teams have outperformed larger ones on creative projects.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Time and again, small teams have outperformed larger ones on creative projects.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "catNo": 6,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 21,
+  "total": 32,
+  "text": "**I would much rather** work on a small team than manage a large group of people.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I would much rather work on a small team than manage a large group of people.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 22,
+  "total": 32,
+  "text": "**Given the choice, I’d prefer to** study early in the morning rather than late at night.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Given the choice, I’d prefer to study early in the morning rather than late at night.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 23,
+  "total": 32,
+  "text": "**If I had to choose, I’d go with** the option that offers more long-term stability.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "If I had to choose, I’d go with the option that offers more long-term stability.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 24,
+  "total": 32,
+  "text": "**What I like most about this approach is** how much room it leaves for creativity.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What I like most about this approach is how much room it leaves for creativity.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "catNo": 7,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 25,
+  "total": 32,
+  "text": "**One issue with this is that** not everyone has equal access to the technology involved.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One issue with this is that not everyone has equal access to the technology involved.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 26,
+  "total": 32,
+  "text": "**A common criticism is that** standardized tests don’t measure creativity or practical skills.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A common criticism is that standardized tests don’t measure creativity or practical skills.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 27,
+  "total": 32,
+  "text": "**The problem with this approach is that** it can feel overwhelming for beginners.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The problem with this approach is that it can feel overwhelming for beginners.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 28,
+  "total": 32,
+  "text": "**This raises the question of whether** convenience is worth the extra cost involved.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This raises the question of whether convenience is worth the extra cost involved.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "layout": "category",
+  "loop": 2,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "catNo": 8,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 29,
+  "total": 32,
+  "text": "**One way to address this would be to** offer more flexible deadlines for students.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One way to address this would be to offer more flexible deadlines for students.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 30,
+  "total": 32,
+  "text": "**A possible solution is to** provide additional training before the new system is introduced.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A possible solution is to provide additional training before the new system is introduced.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 31,
+  "total": 32,
+  "text": "**This could be solved by** setting clearer expectations from the very beginning.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This could be solved by setting clearer expectations from the very beginning.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "layout": "expr",
+  "loop": 2,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 32,
+  "total": 32,
+  "text": "**What might help here is** breaking the project into smaller, more manageable steps.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What might help here is breaking the project into smaller, more manageable steps.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "強調する",
+  "catNo": 1,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ],
+  "chapter": "3周目"
+ },
+ {
+  "id": 83,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 1,
+  "total": 32,
+  "text": "**What’s especially important here is that** even small changes can have a big impact over time.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What’s especially important here is that even small changes can have a big impact over time.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 2,
+  "total": 32,
+  "text": "**The most striking part of this is** how quickly attitudes can shift once people see real results.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The most striking part of this is how quickly attitudes can shift once people see real results.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 3,
+  "total": 32,
+  "text": "**It’s worth emphasizing that** communication skills matter just as much as technical knowledge in most careers.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "It’s worth emphasizing that communication skills matter just as much as technical knowledge in most careers.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "強調する",
+  "n": 4,
+  "total": 32,
+  "text": "**Above all,** staying consistent is more important than being perfect from the very beginning.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Above all, staying consistent is more important than being perfect from the very beginning.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "要約する",
+  "catNo": 2,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 5,
+  "total": 32,
+  "text": "**In short,** the benefits of remote work outweigh the drawbacks for most employees.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "In short, the benefits of remote work outweigh the drawbacks for most employees.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 6,
+  "total": 32,
+  "text": "**Put simply,** students who manage their time well tend to perform better overall.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Put simply, students who manage their time well tend to perform better overall.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 7,
+  "total": 32,
+  "text": "**The main takeaway here is that** small daily habits add up to major long-term results.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The main takeaway here is that small daily habits add up to major long-term results.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "要約する",
+  "n": 8,
+  "total": 32,
+  "text": "**Essentially,** this policy gives people more flexibility without adding extra cost.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Essentially, this policy gives people more flexibility without adding extra cost.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "仮定する",
+  "catNo": 3,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 9,
+  "total": 32,
+  "text": "**Suppose that** every student had access to the same resources; outcomes would likely look very different.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Suppose that every student had access to the same resources; outcomes would likely look very different.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 10,
+  "total": 32,
+  "text": "**If that were the case,** fewer people would feel pressured to choose a major so early.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "If that were the case, fewer people would feel pressured to choose a major so early.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 11,
+  "total": 32,
+  "text": "**Assuming this trend continues,** more companies will probably offer flexible working hours within a few years.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Assuming this trend continues, more companies will probably offer flexible working hours within a few years.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "仮定する",
+  "n": 12,
+  "total": 32,
+  "text": "**Let’s imagine that** public transportation were completely free; city traffic would probably decrease significantly.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Let’s imagine that public transportation were completely free; city traffic would probably decrease significantly.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "経験を語る",
+  "catNo": 4,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 13,
+  "total": 32,
+  "text": "**From my own experience,** working part-time actually helped me manage my schedule better.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "From my own experience, working part-time actually helped me manage my schedule better.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 14,
+  "total": 32,
+  "text": "**Speaking from personal experience,** group projects taught me more about communication than any lecture did.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Speaking from personal experience, group projects taught me more about communication than any lecture did.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 15,
+  "total": 32,
+  "text": "**When I was in a similar situation,** asking for help earlier would have saved me a lot of stress.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "When I was in a similar situation, asking for help earlier would have saved me a lot of stress.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "経験を語る",
+  "n": 16,
+  "total": 32,
+  "text": "**Based on what I’ve seen,** students who ask questions in class tend to remember the material longer.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Based on what I’ve seen, students who ask questions in class tend to remember the material longer.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "catNo": 5,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 17,
+  "total": 32,
+  "text": "**More often than not,** people underestimate how long a simple task will actually take.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "More often than not, people underestimate how long a simple task will actually take.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 18,
+  "total": 32,
+  "text": "**As a general rule,** shorter meetings tend to be more productive than longer ones.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "As a general rule, shorter meetings tend to be more productive than longer ones.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 19,
+  "total": 32,
+  "text": "**It’s usually the case that** the first solution isn’t always the best one.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "It’s usually the case that the first solution isn’t always the best one.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "頻度・習慣",
+  "n": 20,
+  "total": 32,
+  "text": "**Time and again,** small teams have outperformed larger ones on creative projects.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Time and again, small teams have outperformed larger ones on creative projects.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "catNo": 6,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 21,
+  "total": 32,
+  "text": "**I would much rather** work on a small team than manage a large group of people.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "I would much rather work on a small team than manage a large group of people.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 22,
+  "total": 32,
+  "text": "**Given the choice, I’d prefer to** study early in the morning rather than late at night.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "Given the choice, I’d prefer to study early in the morning rather than late at night.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 23,
+  "total": 32,
+  "text": "**If I had to choose, I’d go with** the option that offers more long-term stability.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "If I had to choose, I’d go with the option that offers more long-term stability.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "好みを述べる",
+  "n": 24,
+  "total": 32,
+  "text": "**What I like most about this approach is** how much room it leaves for creativity.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What I like most about this approach is how much room it leaves for creativity.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "catNo": 7,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 25,
+  "total": 32,
+  "text": "**One issue with this is that** not everyone has equal access to the technology involved.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One issue with this is that not everyone has equal access to the technology involved.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 26,
+  "total": 32,
+  "text": "**A common criticism is that** standardized tests don’t measure creativity or practical skills.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A common criticism is that standardized tests don’t measure creativity or practical skills.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 27,
+  "total": 32,
+  "text": "**The problem with this approach is that** it can feel overwhelming for beginners.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "The problem with this approach is that it can feel overwhelming for beginners.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "問題を提起する",
+  "n": 28,
+  "total": 32,
+  "text": "**This raises the question of whether** convenience is worth the extra cost involved.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This raises the question of whether convenience is worth the extra cost involved.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "layout": "category",
+  "loop": 3,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "catNo": 8,
+  "cats": 8,
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "timeline": [
+   {
+    "hold": 0.6,
+    "state": 0
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 29,
+  "total": 32,
+  "text": "**One way to address this would be to** offer more flexible deadlines for students.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "One way to address this would be to offer more flexible deadlines for students.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 30,
+  "total": 32,
+  "text": "**A possible solution is to** provide additional training before the new system is introduced.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "A possible solution is to provide additional training before the new system is introduced.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 31,
+  "total": 32,
+  "text": "**This could be solved by** setting clearer expectations from the very beginning.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "This could be solved by setting clearer expectations from the very beginning.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "layout": "expr",
+  "loop": 3,
+  "loops": 3,
+  "cat": "解決策を示す",
+  "n": 32,
+  "total": 32,
+  "text": "**What might help here is** breaking the project into smaller, more manageable steps.",
+  "ja": "",
+  "pageno": false,
+  "fade": 0.2,
+  "fadeColor": "FBF6EC",
+  "narration": "",
+  "states": [
+   {
+    "phase": "listen"
+   },
+   {
+    "phase": "shadow"
+   }
+  ],
+  "timeline": [
+   {
+    "en": "What might help here is breaking the project into smaller, more manageable steps.",
+    "state": 0
+   },
+   {
+    "hold": 5.3,
+    "state": 1
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "layout": "outro",
+  "pageno": false,
+  "narration": "英語力ノートでは、こうした表現トレーニングを定期的に投稿しています。次の動画もお楽しみに。チャンネル登録してお待ちください。",
+  "chapter": "おわりに",
+  "sub": "表現トレーニングを定期的に投稿中",
+  "next": null,
+  "states": [
+   {
+    "pressed": false
+   },
+   {
+    "pressed": true
+   }
+  ],
+  "timeline": [
+   {
+    "jp": "英語力ノートでは、こうした表現トレーニングを定期的に投稿しています。次の動画もお楽しみに。チャンネル登録してお待ちください。",
+    "state": 0,
+    "reveals": [
+     {
+      "at": "お待ちください",
+      "state": 1
+     }
+    ]
+   }
+  ]
+ }
+]
